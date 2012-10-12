@@ -14,15 +14,15 @@ To inject your first view into an activity, you'll need to:
 
 Injecting views into your RoboGuice activities is simple. First, create a new Activity that inherits from RoboActivity:
 
-
+```java
     public class MyActivity extends RoboActivity {
         ...
     }
-
+```
 
 Then add a layout to the activity:
 
-
+```java
     // Override onCreate() and call setContentView()
     public class MyActivity extends RoboActivity {
 
@@ -31,10 +31,11 @@ Then add a layout to the activity:
             setContentView(R.layout.myactivity_layout);
         }
     }
+```
 
 Assuming that the `myactivity_layout.xml` file contains a TextView with id `text1`, you can now inject that view into your activity and use it without having to call `findViewById()`
 
-
+```java
     public class MyActivity extends RoboActivity {
         @InjectView(R.id.text1) TextView textView;
 
@@ -44,6 +45,7 @@ Assuming that the `myactivity_layout.xml` file contains a TextView with id `text
             textView.setText("Hello!");
         }
     }
+```
 
 
 That's it! You've injected your first view!
