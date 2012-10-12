@@ -11,12 +11,13 @@ RoboGuice's [Ln](http://code.google.com/p/roboguice/source/browse/roboguice/src/
 
 A Few Examples
 --------------
+```java
     Ln.v("hello there");
     Ln.d("%s %s", "hello", "there");                             // varargs
     Ln.e( exception, "Error during some operation");             // Throwables go at the FRONT!
     Ln.w( exception, "Error during %s operation", "some other");
     Ln.v("hello there, ", "Mr. Invisible");                      // ERROR, Mr. Invisible will never display
-
+```
 
 Common Pitfalls
 ---------------
