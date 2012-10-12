@@ -18,7 +18,7 @@ Welcome to the RoboGuice wiki!
 ### [Upgrade Instructions for Users of RoboGuice 1.1 to go to RoboGuice 1.2](https://github.com/emmby/roboguice/wiki/UpgradingTo12) ###
 ### [Upgrade Instructions for Users of RoboGuice 1.1 to go to RoboGuice 2.0](https://github.com/emmby/roboguice/wiki/UpgradingTo20) ###
 ## Tutorial ##
-### [Your First View Injection](https://github.com/emmby/roboguice/InjectView) ###
+### [Your First View Injection](https://github.com/emmby/roboguice/wiki/InjectView) ###
 ### Your First Resource Injection
 ### Your First System Service Injection
 ### Your First POJO Injection
