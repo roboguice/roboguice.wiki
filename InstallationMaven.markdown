@@ -1,0 +1,27 @@
+Install RoboGuice for Projects Using Maven
+
+Installation for Maven Projects
+===============================
+
+Add the following pom to your `<dependencies>` list in your pom.xml:
+
+
+        <dependency>
+            <groupId>org.roboguice</groupId>
+            <artifactId>roboguice</artifactId>
+            <version>2.0</version>
+        </dependency>
+
+
+If you'd like to be able to mark certain injections as Nullable, you'll want to add the optional [@Nullable annotation](http://code.google.com/p/google-guice/wiki/UseNullable) as well:
+
+
+        <!-- For the optional Nullable annotation -->
+        <dependency>
+            <groupId>com.google.code.findbugs</groupId>
+            <artifactId>jsr305</artifactId>
+            <version>1.3.9</version>
+        </dependency>
+
+
+
