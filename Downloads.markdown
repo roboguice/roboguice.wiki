@@ -19,21 +19,23 @@ If you happen to be using Maven to build your android application, then add the 
 
 ### Version 2.x
 
-
+```xml
     <dependency>
         <groupId>org.roboguice</groupId>
         <artifactId>roboguice</artifactId>
         <version>2.0</version>
     </dependency>
-
+```
 
 ### Version 1.x
 
+```xml
     <dependency>
         <groupId>org.roboguice</groupId>
         <artifactId>roboguice</artifactId>
         <version>1.1</version>
     </dependency>
+```
 
 (If you don't use maven, you should consider looking into it. It makes for a nice developer experience. Check out the [Maven Android Plugin](http://code.google.com/p/maven-android-plugin/wiki/GettingStarted), or look at the [AstroBoy pom.xml](http://code.google.com/p/roboguice/source/browse/samples/pom.xml) for help getting started.)
 
