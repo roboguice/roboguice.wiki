@@ -12,6 +12,7 @@ Use RoboAsyncTask to perform operations in the background. RoboAsyncTask provide
 Example
 -------
 
+```java
     /**
      * Takes a string as a search and brings back another string as result 
      * from the search. The actual search is implemented in the 
@@ -62,6 +63,7 @@ Example
                 dialog.dismiss();            
         } 
     }
+```
 
 Don't care about Injection?
 ---------------------------
@@ -82,11 +84,12 @@ Advanced Topic: Managing your own Thread Pools
 
 If you'd like to do anything fancy such as use a single thread Executor for one-at-a-time background operations, or using your own ThreadFactory to name your threads differently, use your own Executor instead of calling `execute()`. See the documentation for java.util.conurrent for more details, but here's an example:
 
+```java
     final KeywordSearchTask keywordSearch = new KeywordSearchTask("puppies");
     final Executor executor = Executors.newSingleThreadExecutor();
 
     executor.execute( keywordSearch.future() );
-
+```
 
 We don't recommend that you override the `RoboAsyncTask.execute()` method, since your tweaks won't get executed if someone uses a custom executor.
 
@@ -95,6 +98,7 @@ Advanced Topic: Handling cancelation
 
 SafeAsyncTasks support the `cancel(boolean mayInterruptThread)`. If you'd like to cancel a task, simply call `cancel(true/false)`. `cancel(false)` is beyond the scope of this document (see [Future](http://download.oracle.com/javase/1.5.0/docs/api/java/util/concurrent/Future.html)), but if you'd like to make interruptible tasks via `cancel(true)` then you just need to override `onInterrupted(InterruptedException)` in your task.
 
+```java
     public class ExampleBackgroundTask extends RoboAsyncTask<Void> {
 
         public Void call() throws Exception {
@@ -115,6 +119,7 @@ SafeAsyncTasks support the `cancel(boolean mayInterruptThread)`. If you'd like t
     t.execute();
     ...
     t.cancel(true);
+```
 
 Advanced Topic: Dealing with Activity death
 -------------------------------------------
@@ -123,6 +128,7 @@ Sometimes you want your background tasks to continue operating after an activity
 
 If you'd like your background tasks to get automatically canceled when your activity is destroyed, use the `@Observes OnDestroyEvent` pattern:
 
+```java
     public class ExampleBackgroundTask extends RoboAsyncTask<Void> {
 
         public Void call() throws Exception {
@@ -143,6 +149,5 @@ If you'd like your background tasks to get automatically canceled when your acti
             cancel(true);
         }
     }
-
-
+```
 
