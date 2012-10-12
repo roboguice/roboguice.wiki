@@ -4,19 +4,19 @@
 
 Installation
 
--   [For Projects Using Maven](InstallationMaven)
--   [For Non-Maven Projects](InstallationNonMaven)
--   [Inheriting from RoboGuice Classes](InheritingFromRoboGuice)
--   [(Upgrade Instructions for Users of RoboGuice 1.1)](UpgradingTo20)
+-   [For Projects Using Maven](wiki/InstallationMaven)
+-   [For Non-Maven Projects](wiki/InstallationNonMaven)
+-   [Inheriting from RoboGuice Classes](wiki/InheritingFromRoboGuice)
+-   [(Upgrade Instructions for Users of RoboGuice 1.1)](wiki/UpgradingTo20)
 
 Tutorial
 
--   [Your First View Injection](InjectView)
+-   [Your First View Injection](wiki/InjectView)
 -   Your First Resource Injection
 -   Your First System Service Injection
 -   Your First POJO Injection
 -   Injecting *into* a POJO
--   Your First Singleton and ContextSingleton (Understanding Scopes)
+-   Your First Singleton and ContextSingleton (wiki/Understanding Scopes)
 -   Your First Custom Binding
 -   Your First Injected Fragment
 -   Your First Injected Service and BroadcastReceiver
@@ -40,15 +40,15 @@ How To: Inject into an object that you don't instantiate
 
 How To: Dealing with Circular Dependencies
 
-[How To: Work with Library Projects](LibraryProjects)
+[How To: Work with Library Projects](wiki/LibraryProjects)
 
-[How To: Deal with ComputationException due to StackOverflowError](ComputationExceptionStackOverflow)
+[How To: Deal with ComputationException due to StackOverflowError](wiki/ComputationExceptionStackOverflow)
 
 How To: Taming Fragmentation using RoboGuice
 
 Examples
 
--   [Astroboy - Sample Application](http://code.google.com/p/roboguice/source/browse/#hg%2Fastroboy)
+-   [Astroboy - Sample Application](https://github.com/emmby/roboguice/tree/master/astroboy)
 -   [Links](Links)
 
 API Documentation
@@ -57,24 +57,24 @@ API Documentation
 
 History
 
--   [Release History](ReleaseHistory)
+-   [Release History](wiki/ReleaseHistory)
 
 Maintainer Instructions
 
--   [Maintainer Instructions](MaintainerInstructions)
--   [Roadmap](Roadmap)
+-   [Maintainer Instructions](wiki/MaintainerInstructions)
+-   [Roadmap](wiki/Roadmap)
 
 RoboGuice 1.1 (deprecated)
 
--   [Installation](Installation)
--   [Downloads](Downloads)
--   [Injecting Contexts](InjectingContexts)
--   [Provided Services](ProvidedInjections)
--   [How to Inject XYZ?](HowToInjectXYZ)
--   [Working with Background Tasks](RoboAsyncTask)
--   [Testing](Testing)
--   [Making Your App Smaller](ProGuard)
--   [Logging](Logging)
--   [Events](Events)
--   [Making Contributions](MakingContributions)
--   [CouldNotLoadFinalizer](CouldNotLoadFinalizer)
+-   [Installation](wiki/Installation)
+-   [Downloads](wiki/Downloads)
+-   [Injecting Contexts](wiki/InjectingContexts)
+-   [Provided Services](wiki/ProvidedInjections)
+-   [How to Inject XYZ?](wiki/HowToInjectXYZ)
+-   [Working with Background Tasks](wiki/RoboAsyncTask)
+-   [Testing](wiki/Testing)
+-   [Making Your App Smaller](wiki/ProGuard)
+-   [Logging](wiki/Logging)
+-   [Events](wiki/Events)
+-   [Making Contributions](wiki/MakingContributions)
+-   [CouldNotLoadFinalizer](wiki/CouldNotLoadFinalizer)
