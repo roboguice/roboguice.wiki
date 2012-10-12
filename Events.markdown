@@ -7,6 +7,7 @@ Thanks to Adam Tybor and John Ericksen for making this feature happen.
 
 A simple example:
 
+```java
     public class MyActivity extends RoboActivity {
         // You must "register" your listener in the current context by injecting it.
         // Injection is commonly done here in the activity, but can also be done anywhere really.
@@ -38,6 +39,7 @@ A simple example:
             Ln.d("Hello, world!")
         }
     }
+```
 
 Things to be Aware of
 ---------------------
@@ -70,6 +72,7 @@ Creating your Own Events
 
 Let's say you want to trigger a "Buy" event when a user clicks on a buy button.
 
+```java
     public class MyOtherActivity extends RoboActivity {  
         // You'll need the EventManager if you want to trigger an event.  
         @Inject protected EventManager eventManager;
@@ -97,6 +100,7 @@ Let's say you want to trigger a "Buy" event when a user clicks on a buy button.
     class MyBuyEvent {
         ...
     }
+```
 
 
 An "event" may be of any object type. So it's up to you what you might like to put in `MyBuyEvent`.
@@ -105,4 +109,3 @@ You Might Like...
 -----------------
 
 Using `@Observes OnDestroyEvent` to [kill background tasks](http://code.google.com/p/roboguice/wiki/RoboAsyncTask#Advanced_Topic:_Dealing_with_Activity_death) when their associated activity goes away
-
