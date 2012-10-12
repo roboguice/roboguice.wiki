@@ -7,6 +7,7 @@ RoboGuice is a framework that brings the simplicity and ease of Dependency Injec
 
 To give you an idea, take a look at this simple example of a typical Android activity:
 
+```java
     class AndroidWay extends Activity { 
         TextView name; 
         ImageView thumbnail; 
@@ -25,11 +26,13 @@ To give you an idea, take a look at this simple example of a typical Android act
             name.setText( "Hello, " + myName ); 
         } 
     } 
+```
 
 This example is 19 lines of code. If you're trying to read through onCreate(), you have to skip over 5 lines of boilerplate initialization to find the only one that really matters: name.setText(). And complex activities can end up with a lot more of this sort of initialization code.
 
 Compare this to the same app, written using RoboGuice:
 
+```java
     class RoboWay extends RoboActivity { 
         @InjectView(R.id.name)             TextView name; 
         @InjectView(R.id.thumbnail)        ImageView thumbnail; 
@@ -43,6 +46,7 @@ Compare this to the same app, written using RoboGuice:
             name.setText( "Hello, " + myName ); 
         } 
     } 
+```
 
 In this example, onCreate() is much easier to take in at a glance. All the platform boilerplate is stripped away and you're left with just your own app's business logic. Do you need a SystemService? Inject one. Do you need a View or Resource? Inject those, too, and RoboGuice will take care of the details.
 
