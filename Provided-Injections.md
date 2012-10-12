@@ -43,6 +43,7 @@ Android Services
 
 Example
 
+```java
   public class MyActivity extends RoboActivity {
     @Inject MyComponent component;
 
@@ -54,10 +55,11 @@ Example
         this.context = context;
       }
   }
-
+```
 
 Provider Example
 
+```java
     public class MyComponent {
         Context context;
 
@@ -66,7 +68,7 @@ Provider Example
           this.context = context;
         }
     }
-
+```
 
 ### Application
 
@@ -77,6 +79,7 @@ Provider Example
 
 Strongly Typed Application Example
 
+```java
     public class MyRoboApplication extends RoboApplication {
     }
 
@@ -91,10 +94,11 @@ Strongly Typed Application Example
           this.application= application;
         }
     }
-
+```
 
 Strongly Typed Provider Example
 
+```java
     public class MyRoboApplication extends RoboApplication {
     }
 
@@ -106,7 +110,7 @@ Strongly Typed Provider Example
           this.application= applicationProvider.get();
         }
     }
-
+```
 
 *Note: The guice bindings are created in such a way that you can inject any type of application class in the full application hierarchy. So any where that `MyRoboApplication` is being injected you can also inject `RoboApplication`, or just the Android `Application` as well.*
 
@@ -119,6 +123,7 @@ Strongly Typed Provider Example
 
 Example
 
+```java
     public static class MyComponent {
       Activity activity;
 
@@ -127,10 +132,11 @@ Example
         this.activity = activity;
       }
     }
-
+```
 
 Provider Example
 
+```java
     public class MyComponent {
         Provider<Activity> activityProvider;
 
@@ -139,11 +145,13 @@ Provider Example
           this.activityProvider = activity;
         }
     }
+```
 
 Note: Currently RoboGuice cannot bind an applications individual activities. There is no way to inject `MyActivity` out of the box like RoboGuice can do with applications.
 
 In order to inject strongly typed activities you need to create your own binding in a custom application module and provide that module to guice when the application is configured.
 
+```java
     public class MyModule extends AbstractAndroidModule {
       @Override @SuppressWarnings("unchecked")
       protected void configure() {
@@ -152,6 +160,7 @@ In order to inject strongly typed activities you need to create your own binding
           .in(ContextScoped.class);
       }
     }
+```
 
 
 ### Shared Preferences
@@ -164,23 +173,28 @@ In order to inject strongly typed activities you need to create your own binding
 By default roboguice will retrieve an instance of Android SharedPreferences using the filename: "default". This is not the default file name android uses for your shared preferences. If you would like to override the file name then you can set up a binding when RoboGuice is initialized.
 
 Android Default Shared Preferences File Name Binding
+
+```java
     bindConstant()
         .annotatedWith(SharedPreferencesName.class)
         .to("com.mypackage.myapp_preferences"); 
-
+```
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject SharedPreferences sharedPreferences;
     }
-
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<SharedPreferences> sharedPreferencesrProvider;
     }
+```
 
 
 ### Content Resolver
@@ -192,16 +206,20 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject ContentResolver contentResolver;
     }
+```
 
 
 Provider Example
+
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<ContentResolver> contentResolverProvider;
     }
-
+```
 
 ### Asset Manager
 
@@ -211,17 +229,21 @@ Provider Example
 -   **Injection Points:** Constructors, Fields, Methods
 
 Example
+
+```java
     public class MyActivity extends RoboActivity {
       @Inject AssetManager assetManager;
     }
+```
 
 
 Provider Example
 
-
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<AssetManager> assetManagerProvider;
     }
+```
 
 
 ### Resources
@@ -233,15 +255,19 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Resources resources;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<Resources> resources;
     }
+```
 
 
 ### Location Manager
@@ -253,15 +279,19 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject LocationManager locationManager;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<LocationManager> locationManagerProvider;
     }   
+```
 
 ### Window Manager
 
@@ -272,16 +302,20 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject WindowManager windowManager;
     }
+```
 
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<WindowManager> windowManager;
     }
+```
 
 
 ### Layout Inflater
@@ -293,15 +327,19 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject LayoutInflater layoutInflater;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<LayoutInflater> layoutInflaterProvider;
     }
+```
 
 ### Activity Manager
 
@@ -312,15 +350,19 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject ActivityManager activityManager;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<ActivityManager> activityManager;
     }
+```
 
 ### Power Manager
 
@@ -331,15 +373,19 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject PowerManager powerManager;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<PowerManager> powerManagerProvider;
     }
+```
 
 ### Alarm Manager
 
@@ -350,15 +396,19 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject AlarmManager alarmManager;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<AlarmManager> alarmManagerProvider;
     }
+```
 
 ### Notification Manager
 
@@ -369,15 +419,19 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject NotificationManager notificationManager;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<NotificationManager> notificationManagerProvider;
     }
+```
 
 ### Keyguard Manager
 
@@ -388,15 +442,19 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject KeyguardManager keyguardManager;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<KeyguardManager> keyguardManagerProvider;
     }
+```
 
 ### Search Manager
 
@@ -407,15 +465,19 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject SearchManager searchManager;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<SearchManager> searchManagerProvider;
     }
+```
 
 ### Vibrator
 
@@ -426,15 +488,19 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Vibrator vibrator;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<Vibrator> vibrator;
     }
+```
 
 ### Connectivity Manager
 
@@ -445,15 +511,19 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject ConnectivityManager connectivityManager;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<ConnectivityManager> connectivityManagerProvider;
     }
+```
 
 ### Wifi Manager
 
@@ -464,15 +534,19 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject WifiManager wifiManager;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<WifiManager> wifiManagerProvider;
     }
+```
 
 ### Input Method Manager
 
@@ -483,15 +557,19 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject InputMethodManager inputMethodManager;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<InputMethodManager> inputMethodManagerProvider;
     }
+```
 
 ### Sensor Manager
 
@@ -502,12 +580,16 @@ Provider Example
 
 Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject SensorManager sensorManager;
     }
+```
 
 Provider Example
 
+```java
     public class MyActivity extends RoboActivity {
       @Inject Provider<SensorManager> sensorManagerProvider;
     }
+```
