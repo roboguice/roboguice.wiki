@@ -8,48 +8,48 @@ Please see the [list of wiki pages](https://github.com/donnfelker/roboguice/wiki
 Welcome to the RoboGuice wiki!
 
 # Table of Contents #
-### [Main RoboGuice Site] (http://roboguice.org/)
-### [A Simple Example](wiki/SimpleExample) ###
-### [What's New in 2.0](wiki/WhatsNew20) ###
+- [Main RoboGuice Site] (http://roboguice.org/)
+- [A Simple Example](wiki/SimpleExample) ###
+- [What's New in 2.0](wiki/WhatsNew20) ###
 ## Installation ##
-### [For Projects Using Maven](wiki/InstallationMaven) ###
-### [For Non-Maven Projects](wiki/InstallationNonMaven) ###
-### [Inheriting from RoboGuice Classes] (wiki/InheritingFromRoboGuice) ###
-### [Upgrade Instructions for Users of RoboGuice 1.1 to go to RoboGuice 1.2](wiki/UpgradingTo12) ###
-### [Upgrade Instructions for Users of RoboGuice 1.1 to go to RoboGuice 2.0](wiki/UpgradingTo20) ###
+- [For Projects Using Maven](wiki/InstallationMaven) ###
+- [For Non-Maven Projects](wiki/InstallationNonMaven) ###
+- [Inheriting from RoboGuice Classes] (wiki/InheritingFromRoboGuice) ###
+- [Upgrade Instructions for Users of RoboGuice 1.1 to go to RoboGuice 1.2](wiki/UpgradingTo12) ###
+- [Upgrade Instructions for Users of RoboGuice 1.1 to go to RoboGuice 2.0](wiki/UpgradingTo20) ###
 ## Tutorial ##
-### [Your First View Injection](wiki/InjectView) ###
-### Your First Resource Injection
-### Your First System Service Injection
-### Your First POJO Injection
-### Injecting into a POJO
-### Your First Singleton and ContextSingleton 
-### Your First Custom Binding
-### Your First Injected Fragment
-### Your First Injected Service and BroadcastReceiver
-### Your First Testcase
-### Your First Injection into a Custom View class
-### Your First Injected Content Provider
+- [Your First View Injection](wiki/InjectView) ###
+- Your First Resource Injection
+- Your First System Service Injection
+- Your First POJO Injection
+- Injecting into a POJO
+- Your First Singleton and ContextSingleton 
+- Your First Custom Binding
+- Your First Injected Fragment
+- Your First Injected Service and BroadcastReceiver
+- Your First Testcase
+- Your First Injection into a Custom View class
+- Your First Injected Content Provider
 ## Background
-### Background: How Injection Works
-### Background: When Injection Just Works, and when you have to call injectMembers()
-### Background: The Difference between Global and Context-scoped Injection
-### Background: Analyzing a Guice Stack Trace
-### Background: What's the difference between Nullable and Optional?
+- Background: How Injection Works
+- Background: When Injection Just Works, and when you have to call injectMembers()
+- Background: The Difference between Global and Context-scoped Injection
+- Background: Analyzing a Guice Stack Trace
+- Background: What's the difference between Nullable and Optional?
 ## How To
-### How To: Remove or replace RoboGuice's default bindings
-### How To: Inject into an object that you don't instantiate
-### How To: Dealing with Circular Dependencies
-### [How To: Work with Library Projects](wiki/LibraryProjects)
-### [How To: Deal with ComputationException due to StackOverflowError](wiki/ComputationExceptionStackOverflow)
-### How To: Taming Fragmentation using RoboGuice
+- How To: Remove or replace RoboGuice's default bindings
+- How To: Inject into an object that you don't instantiate
+- How To: Dealing with Circular Dependencies
+- [How To: Work with Library Projects](wiki/LibraryProjects)
+- [How To: Deal with ComputationException due to StackOverflowError](wiki/ComputationExceptionStackOverflow)
+- How To: Taming Fragmentation using RoboGuice
 ## Examples
-### [AstroBoy - Sample Application](tree/master/astroboy)
-### [Links](wiki/Links)
+- [AstroBoy - Sample Application](tree/master/astroboy)
+- [Links](wiki/Links)
 ## API Documentation
-### [Javadocs](wiki/Links)
+- [Javadocs](wiki/Links)
 ## History
-### [Release History] (wiki/ReleaseHistory)
+- [Release History] (wiki/ReleaseHistory)
 ## Maintainer Instructions
-### [Contributing Code](wiki/MakingContributions)
-### [Roadmap](wiki/Roadmap)
+- [Contributing Code](wiki/MakingContributions)
+- [Roadmap](wiki/Roadmap)
