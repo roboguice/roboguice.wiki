@@ -61,3 +61,18 @@ Welcome to the RoboGuice wiki!
 ## Maintainer Instructions
 - [Contributing Code](wiki/MakingContributions)
 - [Roadmap](wiki/Roadmap)
+
+*### RoboGuice 1.1 (deprecated)*
+
+-   [Installation](wiki/Installation)
+-   [Downloads](wiki/Downloads)
+-   [Injecting Contexts](wiki/InjectingContexts)
+-   [Provided Services](wiki/ProvidedInjections)
+-   [How to Inject XYZ?](wiki/HowToInjectXYZ)
+-   [Working with Background Tasks](wiki/RoboAsyncTask)
+-   [Testing](wiki/Testing)
+-   [Making Your App Smaller](wiki/ProGuard)
+-   [Logging](wiki/Logging)
+-   [Events](wiki/Events)
+-   [Making Contributions](wiki/MakingContributions)
+-   [CouldNotLoadFinalizer](wiki/CouldNotLoadFinalizer)
