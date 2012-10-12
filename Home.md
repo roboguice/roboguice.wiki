@@ -62,7 +62,7 @@ Welcome to the RoboGuice wiki!
 - [Contributing Code](wiki/MakingContributions)
 - [Roadmap](wiki/Roadmap)
 
-*### RoboGuice 1.1 (deprecated)*
+#### RoboGuice 1.1 (deprecated)*
 
 -   [Installation](wiki/Installation)
 -   [Downloads](wiki/Downloads)
