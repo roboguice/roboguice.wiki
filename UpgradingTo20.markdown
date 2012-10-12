@@ -23,40 +23,47 @@ Migrating
 -   If you had any references to Guice 2 in your pom, make sure you remove them.
 -   Update your roboguice pom to use the latest 2.0 version:
 
+```xml
 	<dependency>
 	  <groupId>org.roboguice</groupId>
 	  <artifactId>roboguice</artifactId>
 	  <version>ROBOGUICE-VERSION</version>
 	</dependency>
+```
 
 > Click [here](#Snapshots) if you wish to use snapshots instead of betas, although betas are generally more stable and we'll be able to help you out more easily if you're using a beta and run into an issue.
 
 If you used @Nullable in guice2, you won't find it in the guice3 jar anymore. You can get it by adding the following dependency to your project:
 
+```xml
 	<dependency>
 	    <groupId>com.google.code.findbugs</groupId>
 	    <artifactId>jsr305</artifactId>
 	    <version>1.3.9</version>
 	    <scope>test</scope>
 	</dependency>
+```
 
 If you use fragments you also need to include the compatibility library in your build. The easiest way is to add the public v4 !r6 pom:
 
+```xml
 	<dependency>
 	    <groupId>android.support</groupId>
 	    <artifactId>compatibility-v4</artifactId>
 	    <version>r6</version>
 	</dependency>
+```
 
 The v13 is not available in a public maven repository yet. See the documentation on the Android Developer site if you use ant or [this gist](https://gist.github.com/1259514) if as an example if you use Maven. For Maven users use the [Maven Android SDK Deployer](https://github.com/mosabua/maven-android-sdk-deployer) to get the libraries into your Maven repository easily. **It's no longer necessary/possible to inherit from `RoboApplication` any more since that class is gone. If you wish to override the default !RoboGuice bindings, you may specify a custom module classname in a string-array resource called "roboguice\_modules" in `res/values/roboguice.xml`. eg.**
 
+```xml
 	<?xml version="1.0" encoding="utf-8"?>
 	  <resources> 
 	    <string-array name="roboguice_modules">
 	    <item>com.mypackage.MyModule</item>
 	  </string-array>
 	</resources>
-
+```
 
 -   Any such module should extend AbstractModule rather than RoboModule and needs to have a no argument constructor since it will be created via reflection and newInstance. Alternately, you can use a single-argument constructor that takes a Context, if your module needs to have access to the application context.
 -   If you used SharedPreferences, RoboGuice1 used to use a default prefs file named "default.xml". RoboGuice2 will now use the same prefs file as `PreferenceManager.getSharedPreferences()`, which is usually something like `com.yourpackage_preferences.xml`. If you would like to change back to the old filename (or any other filename), add this to your module: `bindConstant().annotatedWith(SharedPreferencesName.class).to("default");`
@@ -101,6 +108,7 @@ Snapshots
 
 Need a fix that hasn't been released into a beta or dot release yet? You can use a snapshot build if necessary. If you use Maven add this repository
 
+```xml
 	<repositories>
 	  <repository>
 	    <id>oss-sonatype</id>
@@ -111,9 +119,11 @@ Need a fix that hasn't been released into a beta or dot release yet? You can use
 	    </snapshots>
 	  </repository>
 	</repositories>
+```
 
 and update your dependencies to this for now
 
+```xml
     <dependency>
       <groupId>com.google.inject</groupId>
       <artifactId>guice</artifactId>
@@ -125,6 +135,6 @@ and update your dependencies to this for now
       <artifactId>roboguice</artifactId>
       <version>2.0-SNAPSHOT</version>
     </dependency>
-
+```
 
 and update the roboguice version as required if snapshot versions change.
