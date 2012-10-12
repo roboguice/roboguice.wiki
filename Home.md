@@ -8,7 +8,7 @@ Please see the [list of wiki pages](https://github.com/donnfelker/roboguice/wiki
 Welcome to the RoboGuice wiki!
 
 # Table of Contents #
-### [Main RoboGuice Site] (http://code.google.com/p/roboguice/)
+### [Main RoboGuice Site] (http://roboguice.org/)
 ### [A Simple Example](https://github.com/emmby/roboguice/wiki/SimpleExample) ###
 ### [What's New in 2.0](https://github.com/emmby/roboguice/wiki/WhatsNew20) ###
 ## Installation ##
