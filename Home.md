@@ -44,7 +44,7 @@ Welcome to the RoboGuice wiki!
 ### [How To: Deal with ComputationException due to StackOverflowError](https://github.com/emmby/roboguice/wiki/ComputationExceptionStackOverflow)
 ### How To: Taming Fragmentation using RoboGuice
 ## Examples
-### [AstroBoy - Sample Application](http://code.google.com/p/roboguice/source/browse/#hg%2Fastroboy)
+### [AstroBoy - Sample Application](https://github.com/emmby/roboguice/tree/master/astroboy)
 ### [Links](https://github.com/emmby/roboguice/wiki/Links)
 ## API Documentation
 ### [Javadocs](https://github.com/emmby/roboguice/wiki/Links)
@@ -53,4 +53,3 @@ Welcome to the RoboGuice wiki!
 ## Maintainer Instructions
 ### [Contributing Code](https://github.com/emmby/roboguice/wiki/MakingContributions)
 ### [Roadmap](https://github.com/emmby/roboguice/wiki/Roadmap)
-
