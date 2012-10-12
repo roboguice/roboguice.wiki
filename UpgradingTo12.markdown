@@ -22,6 +22,7 @@ Migrating
 -   Replace your Guice2-noaop lib with Guice3-noaop
 -   If you use Maven add this repository
 
+```xml
     <repositories>
         <repository>
           <id>oss-sonatype</id>
@@ -32,9 +33,11 @@ Migrating
           </snapshots>
         </repository>
     </repositories>
+```
 
 and update your dependencies to this for now
 
+```xml
     <dependency>
         <groupId>com.google.inject</groupId>
         <artifactId>guice</artifactId>
@@ -46,20 +49,21 @@ and update your dependencies to this for now
         <artifactId>roboguice</artifactId>
         <version>1.2-SNAPSHOT</version>
     </dependency>
+```
 
 and update the roboguice version as required if snapshot versions change.
 
 -   If you use fragments you also need to include the compatibility library in your build. See the documentation on that on the Android Developer site if you use ant or [this gist](https://gist.github.com/1259514) if as an example if you use Maven. For Maven users use the [Maven Android SDK Deployer](https://github.com/mosabua/maven-android-sdk-deployer) to get the libraries into your Maven repository easily.
 -   It's no longer necessary/possible to inherit from `RoboApplication` any more since that class is gone. If you wish to override the default RoboGuice bindings, you may specify a custom module classname in a string-array resource called "roboguice_modules" in `res/values/roboguice.xml`. eg.
 
-`
+```xml
     <?xml version="1.0" encoding="utf-8"?>
     <resources> 
         <string-array name="roboguice_modules">
           <item>com.mypackage.MyModule</item>
         </string-array>
     </resources>
-`
+```
 
 -   Any such module should extend AbstractModule rather than RoboModule and needs to have a no argument constructor since it will be created via reflection and newInstance
 -   For situations such as testcases, you can avoid having to use a resource file by calling [RoboGuice.setApplicationInjector(Application,Module...)](http://code.google.com/p/roboguice/source/browse/roboguice/src/main/java/roboguice/RoboGuice.java#53) in the setup() portion of your test.
