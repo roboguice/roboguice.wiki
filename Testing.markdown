@@ -11,6 +11,7 @@ Next, modify your main application project to export any libraries it uses. In p
 
 Finally, make sure you have the following `<instrumentation>` and `<uses-library>` snippets in your **Test project's** `AndroidManifest.xml`:
 
+```xml
     <manifest xmlns:android="http://schemas.android.com/apk/res/android"
               package="com.mydomain.test">
         <application android:label="MyAppTests">        
@@ -23,6 +24,7 @@ Finally, make sure you have the following `<instrumentation>` and `<uses-library
             android:label="MyApp Tests" />
 
     </manifest>
+```
 
 Unit Testing with RoboUnitTestCase
 ----------------------------------
@@ -31,6 +33,7 @@ Unit testing is the most straight-forward type of testing, and you use [RoboUnit
 
 RoboUnitTestCase is great for testing random bits of code, utility classes, domain models, etc. Here's an example:
 
+```java
     public class MyTest extends RoboUnitTestCase<MyApplication> {
 
         // Make sure you use one of the @*Test annotations AND begin
@@ -42,15 +45,18 @@ RoboUnitTestCase is great for testing random bits of code, utility classes, doma
         }
 
     }
+```
 
 If you're familiar with [InstrumentationTestCase](http://developer.android.com/intl/fr/reference/android/test/InstrumentationTestCase.html), RoboUnitTestCase just adds Guice injection based on the configuration specified in your Application.
 
 Note that for the above testcase to work, you'll need to add a constructor like the following to your Application class:
 
+```java
     public MyApplication( Instrumentation instrumentation ) {
         super();
         attachBaseContext(instrumentation.getTargetContext());
     }
+```
 
 Unit Testing with RoboActivityUnitTestCase
 ------------------------------------------
@@ -61,6 +67,7 @@ A new instance of your activity is constructed for each test method in your `Rob
 
 Here's an example to get you started.
 
+```java
     public class MyActivityUnitTest extends RoboActivityUnitTestCase<MyActivity> {
 
         protected Intent intent = new Intent(Intent.ACTION_MAIN);
@@ -81,15 +88,16 @@ Here's an example to get you started.
             assertEquals( ((TextView)activity.findViewById(R.id.hello)).getText(), "Hello World, Lop!");
         }
     }
-
+```
 
 Note that, as for RoboUnitTestCase, you'll need to add a constructor like the following to your Application class:
 
-
+```java
     public MyApplication( Context context ) {
         super();
         attachBaseContext(context);
     }
+```
 
 
 Functional Testing with ActivityInstrumentationTestCase2
@@ -104,6 +112,7 @@ Long story short:
 
 *Thanks to Matthias Käppler for this explanation.*
 
+```java
     public class MyActivityFunctionalTest extends ActivityInstrumentationTestCase2<MyActivity> {
 
         public MyActivityFunctionalTest() {
@@ -121,6 +130,7 @@ Long story short:
             assertEquals( ((TextView)activity.findViewById(R.id.hello)).getText(), "Hello World, Lop!");
         }
     }
+```
 
 Common Pitfalls
 ---------------
@@ -135,6 +145,7 @@ The problem is that AsyncTask and its cousins do things in the background, then 
 
 You can get around this by introducing a new thread, and making that thread your fake UI thread by calling `Looper.prepare()` and `Looper.loop()`. [RoboLooperThread](http://code.google.com/p/roboguice/source/browse/roboguice/src/main/java/roboguice/util/RoboLooperThread.java) will take care of this for you. Use a Latch to wait for your test to finish:
 
+```java
     public class MyBackgroundTaskTest extends RoboUnitTestCase<MyApplication> {
 
         @MediumTest
@@ -168,12 +179,14 @@ You can get around this by introducing a new thread, and making that thread your
             assertTrue(result[0], result[0].contains("Search"));
         }
     }
+```
 
 Testing background tasks without the background thread
 ------------------------------------------------------
 
 Alternately, if you're using AsyncTask, you can skip the background task entirely by running the operation entirely on the foreground thread, eg.
 
+```java
     public class MyBackgroundTaskTest extends RoboUnitTestCase<MyApplication> {
 
         @MediumTest
@@ -182,6 +195,7 @@ Alternately, if you're using AsyncTask, you can skip the background task entirel
             assertTrue(result.contains("Search"));
         }
     }
+```
 
 
 **Be Aware** that if your AsyncTask contains code you need to execute in `onPostExecute`, it may not always get executed properly, so this technique is only good for testing the result of `doInBackground`.
