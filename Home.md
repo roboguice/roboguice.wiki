@@ -27,7 +27,7 @@ Welcome to the RoboGuice wiki!
 - Injecting into a POJO
 - Your First Singleton and ContextSingleton 
 - [[Your First Custom Binding|CustomBinding]]
-- Your First Injected Fragment
+- [[Your First Injected Fragment|InjectFragment]]
 - Your First Injected Service and BroadcastReceiver
 - Your First Testcase
 - Your First Injection into a Custom View class
