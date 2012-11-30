@@ -17,7 +17,7 @@ Tutorial
 -   [Your First POJO Injection](wiki/InjectPojo)
 -   Injecting *into* a POJO
 -   Your First Singleton and ContextSingleton (wiki/Understanding Scopes)
--   Your First Custom Binding
+-   [Your First Custom Binding](wiki/CustomBinding)
 -   Your First Injected Fragment
 -   Your First Injected Service and BroadcastReceiver
 -   Your First Testcase
