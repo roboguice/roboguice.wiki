@@ -1,6 +1,6 @@
-[A Simple Example](SimpleExample)
+[A Simple Example](/SimpleExample)
 
-[What's New in 2.0](WhatsNew20)
+[What's New in 2.0](/WhatsNew20)
 
 Installation
 
