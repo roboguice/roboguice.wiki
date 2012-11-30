@@ -12,7 +12,7 @@ Installation
 Tutorial
 
 -   [Your First View Injection](wiki/InjectView)
--   Your First Resource Injection
+-   [Your First Resource Injection](InjectResource)
 -   Your First System Service Injection
 -   Your First POJO Injection
 -   Injecting *into* a POJO
