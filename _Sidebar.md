@@ -1,6 +1,6 @@
-[A Simple Example](/SimpleExample)
+[A Simple Example](wiki/SimpleExample)
 
-[What's New in 2.0](/WhatsNew20)
+[What's New in 2.0](wiki/WhatsNew20)
 
 Installation
 
@@ -12,9 +12,9 @@ Installation
 Tutorial
 
 -   [Your First View Injection](wiki/InjectView)
--   [Your First Resource Injection](InjectResource)
--   Your First System Service Injection
--   Your First POJO Injection
+-   [Your First Resource Injection](wiki/InjectResource)
+-   [Your First System Service Injection](wiki/InjectSystemService)
+-   [Your First POJO Injection](wiki/InjectPojo)
 -   Injecting *into* a POJO
 -   Your First Singleton and ContextSingleton (wiki/Understanding Scopes)
 -   Your First Custom Binding
