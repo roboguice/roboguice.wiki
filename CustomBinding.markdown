@@ -2,6 +2,9 @@
 
 ## Overview
 
+_[I suggest we move this to an Advanced custom binding page, and instead do a simple version that uses roboguice.xml.  Here's a note i wrote up about it way back when https://groups.google.com/forum/#!topic/roboguice/hjBGp2GzaQA/discussion -Mike]_
+
+
 A custom binding allows you to specify which implementation of an interface should be used when injecting that interface. This allows you to easily change implementations of an interface throughout the codebase from a single location.
 
 To create a custom binding you need to take the following steps:
