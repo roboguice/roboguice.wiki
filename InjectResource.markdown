@@ -3,19 +3,13 @@
 ## Overview
 
 To inject your first resource into an activity, you'll need to:
-1. Inherit from !RoboActivity
-2. Annotate your resources with `@InjectResource`
+
+1. Inherit from RoboActivity
+1. Annotate your resources with `@InjectResource`
 
 ## Your First Resource Injection
 
-First you need an Activity that inherits from !RoboActivity:
-
-```java
-public class MyActivity extends RoboActivity {
-    // your code goes here
-```
-
-Assuming that you have an animation `my_animation.xml` in your `res/anim` folder you can now reference it with an annotation
+First you need an Activity that inherits from RoboActivity.  Then, assuming that you have an animation `my_animation.xml` in your `res/anim` folder, you can now reference it with an annotation:
 
 ```java
 public class MyActivity extends RoboActivity {
