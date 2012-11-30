@@ -24,7 +24,6 @@ Welcome to the RoboGuice wiki!
 - [[Your First Resource Injection|InjectResource]]
 - [[Your First System Service Injection|InjectSystemService]]
 - [[Your First POJO Injection|InjectPojo]]
-- Injecting into a POJO
 - Your First Singleton and ContextSingleton 
 - [[Your First Custom Binding|CustomBinding]]
 - [[Your First Injected Fragment|InjectFragment]]
