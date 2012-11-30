@@ -53,7 +53,6 @@ Examples
 
 API Documentation
 
--   [Javadocs](http://roboguice.googlecode.com/hg/roboguice/docs/apidocs/index.html)
 
 History
 
@@ -68,6 +67,7 @@ RoboGuice 1.1 (deprecated)
 
 -   [[Installation]]
 -   [[Downloads]]
+-   [Javadocs](http://roboguice.googlecode.com/hg/roboguice/docs/apidocs/index.html)
 -   [[Injecting Contexts|InjectingContexts]]
 -   [[Provided Services|Provided-Injections]]
 -   [[How to Inject XYZ?|HowToInjectXYZ]]
