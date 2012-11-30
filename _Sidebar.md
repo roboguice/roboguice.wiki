@@ -36,6 +36,8 @@ Background: What's the difference between Nullable and Optional?
 
 How To: Remove or replace RoboGuice's default bindings
 
+How To: Use your own BaseActivity with RoboGuice
+
 How To: Inject into an object that you don't instantiate
 
 How To: Dealing with Circular Dependencies
