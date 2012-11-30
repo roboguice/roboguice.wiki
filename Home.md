@@ -21,9 +21,9 @@ Welcome to the RoboGuice wiki!
 
 ## Tutorial
 - [Your First View Injection](wiki/InjectView)
-- Your First Resource Injection
-- Your First System Service Injection
-- Your First POJO Injection
+- [Your First Resource Injection](wiki/InjectResource)
+- [Your First System Service Injection](wiki/InjectSystemResource)
+- [Your First POJO Injection](wiki/InjectPojo)
 - Injecting into a POJO
 - Your First Singleton and ContextSingleton 
 - Your First Custom Binding
