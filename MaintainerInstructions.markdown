@@ -1,4 +1,57 @@
-## Continuous Integration
+## Introduction
+
+If you're a user of RoboGuice, you will probably not need to read this documentation.  However, if you're a developer of RoboGuice, this page will be useful to you.
+
+## Requirement
+
+ * Java SDK installed
+ * Android SDK installed
+ * Apache Maven installed
+
+## Common Build Targets in roboguice folder (library code)
+
+  * `mvn` or `mvn package`- build jar
+  * `mvn install` - install jars to your local ~/.m2 directory and do full build including any tests
+  * `mvn javadoc:javadoc` - build javadocs
+  * `mvn source:jar` - build sources jar file
+  * `mvn deploy` - build and deploy the jar to oss.sonatype.org to stage before making publicly available
+
+## Common Build Targets in sample folder (Astroboy example code) 
+
+ * `mvn install` to build the apk
+ * `mvn android:deploy` to deploy the apk to a running emulator or device
+
+## Common Build Targets in tests folder (instrumentation code) 
+
+To run the test you will have to have a running emulator or connected device
+
+  * `ant tests` or `mvn install` to build and run the tests
+
+## Style Guide 
+
+RoboGuice follows some fairly established java style conventions, and some that are less established.  In general, follow the examples you see in the existing code, but here are a few that may not be obvious:
+
+  * Don't use hungarian notation.
+  * Prefer protected over private to allow library users to override functionality.
+  * Similarly, don't use final for fields.
+  * But DO prefer final for local variables.
+  * Prefer vertical spacing to curly braces for single-statement conditionals.
+
+## Help
+
+For help with build refer to the documentation for the Maven Android Plugin and Maven itself and feel free to post to the mailing list.
+
+## Virtual Infrastructure
 Build Status: [![Build Status](https://travis-ci.org/emmby/roboguice.png)](https://travis-ci.org/emmby/roboguice)
 
-Travis Configuration file available here: https://github.com/emmby/roboguice/blob/master/.travis.yml
+We use github to host our revision control and our wiki.  Currently and our bug tracking is on our old provider, Google Code.
+
+We use oss.sonatype.org to host our maven repository.
+
+We use Travis-CI to provide our continuous integration server.
+
+## Getting Started with IntelliJ
+1.  File -> New Project...
+1.  Import project from existing model (Maven)
+1.  Import using [these settings](https://img.skitch.com/20110107-k8r63aid278g4ni6picx4aryi6.jpg)
+1.  Import all three found projects (roboguice, astroboy, tests)
