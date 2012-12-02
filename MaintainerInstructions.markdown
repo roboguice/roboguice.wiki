@@ -44,7 +44,7 @@ For help with build refer to the documentation for the Maven Android Plugin and 
 ## Virtual Infrastructure
 Build Status: [![Build Status](https://travis-ci.org/emmby/roboguice.png)](https://travis-ci.org/emmby/roboguice)
 
-We use github to host our revision control and our wiki.  Currently and our bug tracking is on our old provider, Google Code.
+We use github to host our revision control and our wiki.  Currently our bug tracking is on our old provider, Google Code.
 
 We use oss.sonatype.org to host our maven repository.
 
