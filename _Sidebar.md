@@ -1,8 +1,7 @@
 # Table of Contents
 
-[[A Simple Example|Home]]
-
-[[What's New in 2.0|WhatsNew20]]
+-   [[A Simple Example|Home]]
+-   [[What's New in 2.0|WhatsNew20]]
 
 ## Installation
 
@@ -25,29 +24,23 @@
 -   Your First Injection into a Custom View class
 -   Your First Injected Content Provider
 
-Background: How Injection Works
+## Background
 
-Background: When Injection Just Works, and when you have to call injectMembers()
+-   How Injection Works
+-   When Injection Just Works, and when you have to call injectMembers()
+-   The Difference between Global and Context-scoped Injection
+-   Analyzing a Guice Stack Trace
+-   What's the difference between Nullable and Optional?
 
-Background: The Difference between Global and Context-scoped Injection
+## How To
 
-Background: Analyzing a Guice Stack Trace
-
-Background: What's the difference between Nullable and Optional?
-
-How To: Remove or replace RoboGuice's default bindings
-
-How To: Use your own BaseActivity with RoboGuice
-
-How To: Inject into an object that you don't instantiate
-
-How To: Dealing with Circular Dependencies
-
-[[How To: Work with Library Projects|LibraryProjects]]
-
-[[How To: Deal with ComputationException due to StackOverflowError|ComputationExceptionStackOverflow]]
-
-How To: Taming Fragmentation using RoboGuice
+-   Remove or replace RoboGuice's default bindings
+-   Use your own BaseActivity with RoboGuice
+-   Inject into an object that you don't instantiate
+-   Dealing with Circular Dependencies
+-   [[Work with Library Projects|LibraryProjects]]
+-   [[Deal with ComputationException due to StackOverflowError|ComputationExceptionStackOverflow]]
+-   Taming Fragmentation using RoboGuice
 
 ## Examples
 
