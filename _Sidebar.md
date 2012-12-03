@@ -1,4 +1,4 @@
-[[A Simple Example|SimpleExample]]
+[[A Simple Example|Home]]
 
 [[What's New in 2.0|WhatsNew20]]
 
