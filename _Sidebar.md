@@ -1,15 +1,17 @@
+# Table of Contents
+
 [[A Simple Example|Home]]
 
 [[What's New in 2.0|WhatsNew20]]
 
-Installation
+## Installation
 
 -   [[For Projects Using Maven|InstallationMaven]]
 -   [[For Non-Maven Projects|InstallationNonMaven]]
 -   [[Inheriting from RoboGuice Classes|InheritingFromRoboGuice]]
 -   [[(Upgrade Instructions for Users of RoboGuice 1.1)|UpgradingTo20]]
 
-Tutorial
+## Tutorial
 
 -   [[Your First View Injection|InjectView]]
 -   [[Your First Resource Injection|InjectResource]]
