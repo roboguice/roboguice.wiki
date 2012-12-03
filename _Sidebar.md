@@ -49,24 +49,24 @@ How To: Dealing with Circular Dependencies
 
 How To: Taming Fragmentation using RoboGuice
 
-Examples
+## Examples
 
 -   [Astroboy - Sample Application](https://github.com/emmby/roboguice/tree/master/astroboy)
 -   [[Links|Links]]
 
-API Documentation
+## API Documentation
 
 
-History
+## History
 
 -   [[Release History|ReleaseHistory]]
 
-Maintainer Instructions
+## Maintainer Instructions
 
 -   [[Maintainer Instructions|MaintainerInstructions]]
 -   [[Roadmap|Roadmap]]
 
-RoboGuice 1.1 (deprecated)
+## RoboGuice 1.1 (deprecated)
 
 -   [[Installation]]
 -   [[Downloads]]
