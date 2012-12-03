@@ -13,7 +13,7 @@ Add the following pom to your `<dependencies>` list in your pom.xml:
         </dependency>
 ```
 
-If you'd like to be able to mark certain injections as Nullable, you'll want to add the optional [@Nullable annotation](http://code.google.com/p/google-guice/wiki/UseNullable) as well:
+If you'd like to be able to mark certain injections as Nullable, you'll want to add the optional [@Nullable annotation](http://code.google.com/p/google-guice/wiki/UseNullable) as well.  You may not use this, but if you'd like to:
 
 ```xml
         <!-- For the optional Nullable annotation -->
