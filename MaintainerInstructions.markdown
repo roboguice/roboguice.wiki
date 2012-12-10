@@ -8,6 +8,18 @@ If you're a user of RoboGuice, you will probably not need to read this documenta
  * Android SDK installed
  * Apache Maven installed
 
+## How to Build the Source
+
+  * Install Apache Maven from http://maven.apache.org/
+  * Install the Android SDK including all platform versions and all extras
+  * Run ```mvn clean install``` from the root directory to build roboguice and the sample astroboy.
+  * Deploy astroboy on a connected device/emulator with
+```
+  cd astroboy
+  mvn android:deploy  # Deploy
+  mvn android:run     # Run
+```
+
 ## Common Build Targets in roboguice folder (library code)
 
   * `mvn` or `mvn package`- build jar
