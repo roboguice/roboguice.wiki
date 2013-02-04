@@ -59,4 +59,4 @@ Visit the [Installation](Installation) page for all the details on how to config
 Additional Examples
 -------------------
 
-Documentation on how to use RoboGuice is never as far along as we'd like it to be, but we do have a sample application that should get you off the ground. If you're looking for an idea of what RoboGuice can do, check out the [Astroboy example](https://github.com/emmby/roboguice/tree/master/astroboy).
+Documentation on how to use RoboGuice is never as far along as we'd like it to be, but we do have a sample application that should get you off the ground. If you're looking for an idea of what RoboGuice can do, check out the [Astroboy example](https://github.com/roboguice/roboguice/tree/master/astroboy).

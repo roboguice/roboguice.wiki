@@ -7,7 +7,7 @@ If you'd like to experiment with your own changes to RoboGuice, we encourage you
 
 Here are some best practices for how to use a clone.
 
-1.  If you don't have one already, [fork the repository](https://github.com/emmby/roboguice) by clicking Fork button.
+1.  If you don't have one already, [fork the repository](https://github.com/roboguice/roboguice) by clicking Fork button.
 2.  Hack on your changes. 
 3.  Send a pull request
 

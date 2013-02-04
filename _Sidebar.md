@@ -44,7 +44,7 @@
 
 ## Examples
 
--   [Astroboy - Sample Application](https://github.com/emmby/roboguice/tree/master/astroboy)
+-   [Astroboy - Sample Application](https://github.com/roboguice/roboguice/tree/master/astroboy)
 -   [[Links|Links]]
 
 ## API Documentation

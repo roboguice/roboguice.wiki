@@ -27,4 +27,4 @@ class MyActivity extends RoboActivity {
         // rest of your code
 ```
 
-As you can see Roboguice knows how to get a reference to the System Service you what. It looks at the classname you want to Inject and detects that it is a system service. If you want to know more about how it works you can read about bindings in Roboguice on this wiki or take a peek into the [DefaultRoboModule.java](https://github.com/emmby/roboguice/blob/master/roboguice/src/main/java/roboguice/config/DefaultRoboModule.java) file.
+As you can see Roboguice knows how to get a reference to the System Service you what. It looks at the classname you want to Inject and detects that it is a system service. If you want to know more about how it works you can read about bindings in Roboguice on this wiki or take a peek into the [DefaultRoboModule.java](https://github.com/roboguice/roboguice/blob/master/roboguice/src/main/java/roboguice/config/DefaultRoboModule.java) file.
