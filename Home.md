@@ -52,7 +52,7 @@ In this example, onCreate() is much easier to take in at a glance. All the platf
 
 RoboGuice's goal is to make your code be about your app, rather than be about all the initialization and lifecycle code you typically have to maintain in Android.
 
-Visit the [Installation](Installation) page for all the details on how to configure your first RoboGuice application.
+Visit the [Installation](InstallationMaven) page for all the details on how to configure your first RoboGuice application.
 
 
 
