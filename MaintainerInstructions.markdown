@@ -54,11 +54,15 @@ RoboGuice follows some fairly established java style conventions, and some that 
 For help with build refer to the documentation for the Maven Android Plugin and Maven itself and feel free to post to the mailing list.
 
 ## Virtual Infrastructure
-Build Status: [![Build Status](https://travis-ci.org/emmby/roboguice.png)](https://travis-ci.org/emmby/roboguice)
+Build Status: [![Build Status](https://travis-ci.org/roboguice/roboguice.png)](https://travis-ci.org/roboguice/roboguice)
 
 We use github to host our revision control and our wiki.  Currently our bug tracking is on our old provider, Google Code.
 
 We use oss.sonatype.org to host our maven repository.
+
+Our official releases are available at http://repo1.maven.org/maven2/org/roboguice/roboguice/
+
+Our developer SNAPSHOT releases are available at https://oss.sonatype.org/content/repositories/snapshots/org/roboguice/.  Snapshots are built and uploaded automatically by Travis for passing builds.
 
 We use Travis-CI to provide our continuous integration server.
 
