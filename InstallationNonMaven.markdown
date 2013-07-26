@@ -17,3 +17,4 @@ We also recommend that you configure your IDE to find the source jars for these 
 -   [RoboGuice Directory](http://repo1.maven.org/maven2/org/roboguice/roboguice/)
 -   [Guice Directory](http://repo1.maven.org/maven2/com/google/inject/guice/)
 -   [jsr305 Directory](http://repo1.maven.org/maven2/com/google/code/findbugs/jsr305/)
+-   [jsr330 Directory](http://repo1.maven.org/maven2/javax/inject/javax.inject/1/)
