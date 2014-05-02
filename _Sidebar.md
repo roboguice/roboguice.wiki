@@ -59,18 +59,3 @@
 -   [[Maintainer Instructions|MaintainerInstructions]]
 -   [[Roadmap|Roadmap]]
 
-## RoboGuice 1.1 (deprecated)
-
--   [[Installation]]
--   [[Downloads]]
--   [Javadocs](http://roboguice.googlecode.com/hg/roboguice/docs/apidocs/index.html)
--   [[Injecting Contexts|InjectingContexts]]
--   [[Provided Services|Provided-Injections]]
--   [[How to Inject XYZ?|HowToInjectXYZ]]
--   [[Working with Background Tasks|Working-with-RoboAsyncTask]]
--   [[Testing]]
--   [[Making Your App Smaller|ProGuard]]
--   [[Logging]]
--   [[Events]]
--   [[Making Contributions|MakingContributions]]
--   [[CouldNotLoadFinalizer]]
