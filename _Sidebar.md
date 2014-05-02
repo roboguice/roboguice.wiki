@@ -2,13 +2,13 @@
 
 -   [[A Simple Example|Home]]
 -   [[What's New in 2.0|WhatsNew20]]
+-   [[3.0 alpha 2|30alpha2]]
 
 ## Installation
 
 -   [[For Projects Using Maven|InstallationMaven]]
 -   [[For Non-Maven Projects|InstallationNonMaven]]
 -   [[Inheriting from RoboGuice Classes|InheritingFromRoboGuice]]
--   [[(Upgrade Instructions for Users of RoboGuice 1.1)|UpgradingTo20]]
 
 ## Tutorial
 
