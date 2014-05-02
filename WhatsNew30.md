@@ -1,4 +1,4 @@
-# What's New in 3.0
+# The Bleeding Edge: What's New in 3.0
 
 3.0 is focusing on performance and usability improvements.  It is not yet ready for use in production apps, but we expect a beta release by the summer.
 
