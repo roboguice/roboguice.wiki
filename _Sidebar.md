@@ -2,7 +2,7 @@
 
 -   [[A Simple Example|Home]]
 -   [[What's New in 2.0|WhatsNew20]]
--   [[3.0 alpha 2|WhatsNew30]]
+-   [[The Bleeding Edge: 3.0 alpha 2|WhatsNew30]]
 
 ## Installation
 
@@ -58,4 +58,3 @@
 
 -   [[Maintainer Instructions|MaintainerInstructions]]
 -   [[Roadmap|Roadmap]]
-
