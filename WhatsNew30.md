@@ -1,6 +1,7 @@
 # The Bleeding Edge: What's New in 3.0
 
-3.0 is focusing on performance and usability improvements.  It is not yet ready for use in production apps, but we expect a beta release by the summer.
+Did you know that RoboGuice is on hundreds of millions of phones and is one of the most widely deployed Android libraries?
+RoboGuice 3.0 is focused on taking performance to the next level.  It is not yet ready for use in production apps, but we expect a beta release by the summer.
 
 ## alpha-2 Changes (May 2014)
 
@@ -27,7 +28,8 @@
 * 
 
 ## Migration Instructions from RoboGuice 2.x
-
+ 
+TBD
 
 
 ## Bug Fixes
