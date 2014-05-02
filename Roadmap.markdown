@@ -1,6 +1,12 @@
 An outline of where we expect RoboGuice to go
 
-2.0 (anticipated)
+3.0 (anticipated)
+-----------------
+- [Change List](https://github.com/roboguice/roboguice/issues?milestone=1&page=1&state=closed)
+
+
+
+2.0
 -----------------
 
 -   Fragment support
@@ -11,4 +17,3 @@ An outline of where we expect RoboGuice to go
 -   Improve ContextScope to reduce churn and duplication? What about concurrency issues?
 -   Refactor application and module code to simplify Getting Started docs
 -   Turn ExtraConverter into a generalized conversion system
-
