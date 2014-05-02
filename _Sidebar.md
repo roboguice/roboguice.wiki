@@ -2,7 +2,7 @@
 
 -   [[A Simple Example|Home]]
 -   [[What's New in 2.0|WhatsNew20]]
--   [[3.0 alpha 2|30alpha2]]
+-   [[3.0 alpha 2|WhatsNew30]]
 
 ## Installation
 
