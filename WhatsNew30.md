@@ -3,9 +3,18 @@
 3.0 is focusing on performance and usability improvements.  It is not yet ready for use in production apps, but we expect a beta release by the summer.
 
 ## alpha-2 Changes (May 2014)
+
+
+        <dependency>
+            <groupId>org.roboguice</groupId>
+            <artifactId>roboguice</artifactId>
+            <version>3.0-alpha-2</version>
+        </dependency>
+
+
 * RoboAppWidgetProvider
 * GlobalEventManager
-* View injection support #158 
+* View injection support #158  
 * Modules are defined in AndroidManifest.xml instead of roboguice.xml
 * Support libraries are now optional
 * Performance improvements
