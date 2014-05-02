@@ -47,13 +47,6 @@
 -   [Astroboy - Sample Application](https://github.com/roboguice/roboguice/tree/master/astroboy)
 -   [[Links|Links]]
 
-## API Documentation
-
-
-## History
-
--   [[Release History|ReleaseHistory]]
-
 ## Maintainer Instructions
 
 -   [[Maintainer Instructions|MaintainerInstructions]]
