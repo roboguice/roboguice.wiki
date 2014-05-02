@@ -2,7 +2,7 @@
 
 3.0 is focusing on performance and usability improvements.  It is not yet ready for use in production apps, but we expect a beta release by the summer.
 
-## alpha-2 Changes
+## alpha-2 Changes (May 2014)
 * RoboAppWidgetProvider
 * GlobalEventManager
 * View injection support #158 
