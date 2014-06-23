@@ -16,7 +16,7 @@
 -   [[Your First Resource Injection|InjectResource]]
 -   [[Your First System Service Injection|InjectSystemService]]
 -   [[Your First POJO Injection|InjectPojo]]
--   Your First Singleton and ContextSingleton (wiki/Understanding Scopes)
+-   [[Your First Singleton and ContextSingleton]] (wiki/Understanding Scopes)
 -   [[Your First Custom Binding|CustomBinding]]
 -   [[Your First Injected Fragment|InjectFragment]]
 -   Your First Injected Service and BroadcastReceiver
