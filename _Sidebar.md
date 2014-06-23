@@ -19,7 +19,7 @@
 -   [[Your First Singleton and ContextSingleton|SingletonAndContextSingleton]] (wiki/Understanding Scopes)
 -   [[Your First Custom Binding|CustomBinding]]
 -   [[Your First Injected Fragment|InjectFragment]]
--   Your First Injected Service and BroadcastReceiver
+-   [[Your First Injected Service and BroadcastReceiver|Injected-Service-and-BroadcastReceiver]]
 -   Your First Testcase
 -   Your First Injection into a Custom View class
 -   Your First Injected Content Provider
