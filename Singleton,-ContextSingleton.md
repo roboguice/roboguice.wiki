@@ -8,7 +8,7 @@
 
 ## Your First Singleton
 
-You should be familiar with injection of Pojos before reading this. See XXX.
+You should be familiar with injection of Pojos before reading this, see [Your First Pojo Injection](https://github.com/roboguice/roboguice/wiki/InjectPojo).
 
 ```java
 class MyActivity extends RoboActivity {
