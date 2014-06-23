@@ -22,40 +22,59 @@ This works out of the box for any POJO with a default constructor.
 
 In the example above, every time a new instance of `MyActivity` is created, it will receive a new instance of `Foo`.
 
-If we now annotate the class `Foo` with `@Singleton`, Roboguice will instantiate only one instance of `Foo` and inject this same instance everytime an injection of `Foo` is required. 
-
-**⚠** Warning : When you
+If we now annotate the class `Foo` with `@Singleton`, Roboguice will instantiate only one instance of `Foo` and inject this same instance every time an injection of `Foo` is required. 
 
 ```java
+@Singleton //a single instance of Foo is now used though the whole app
 class Foo {
-    Bar bar;
-    
-    @Inject
-    public Foo(Bar bar) {
-        this.bar = bar;
-    }
 }
 ```
 
-But where will RoboGuice get an instance of `Bar` to use?  It will follow the same rules as all other injections, namely it will use Bar's default constructor unless Bar has an `@Inject` attribute on one of its constructors.
-
-## Injecting with Field injection
-
-We've shown you how to initialize `Foo` using a default constructor and an `@Inject` annotated constructor.  However, there's another way to initialize values that works in conjunction with these two techniques, which is to use Field injection.
-
-You're already familiar with Field injection from [[View tutorial...]] and [[Resource tutorial...]], but the general idea is to add your Injection annotations directly onto Foo's fields.
+In that case : 
 
 ```java
+new MyRoboActivity().foo = new MyRoboActivity().foo
+```
+### ⚠ Warning ⚠
+
+When you use the annotation `@Singleton`, you create an `Object` that will **never** be garbage collected. It will be destroyed when the application itself is destroyed, but will remain in memory even if your activity doesn't use it anymore. *This annotation can create memory leaks if you don't use it properly.* Read below and see if `@ContextSingleton` would be enough for your needs.
+
+## Context singletons
+
+To the opposite of singletons created via `@Singleton`, **the singletons created via `@ContextSingleton` are tied to an context lifecycle and are garbage collected when this context gets destroyed.**
+
+```java
+@ContextSingleton //a single instance of Foo is now used though the whole app
 class Foo {
-    @Inject Bar bar;
-    
-    // Roboguice doesn't need a constructor, but you might...
 }
 ```
 
-When RoboGuice creates an instance of `Foo`, it will first create an instance of `Bar` and inject it directly into the field named `bar`.  This example is exactly equivalent to the Constructor injection example used above.  It has the advantage of being more succinct and easier to read, but it has the disadvantage of being harder to use if you ever need to use `Foo` in a regular java program that doesn't use RoboGuice, since there's no constructor to call that can initialize `bar`!
+Within the example above, the class `Foo` will now be instantiated **once and only once with a `Context` scope**. This means that 2 instances of `MyActivity` would receive 2 different instances of `Foo` (as opposed to using `@Singleton`, as in that case a single instance would be shared across activities). But, within the same `Context`, `Foo` is instantiated once and only once (as opposed to not using `@Singleton` or `@ContextSingleton` at all, as in that case we would receive a different instance of `Foo` for each injection).
 
-Whether you use Field or Constructor injection is up to you.  You can find more information about the various kinds of Injections here: [[http://code.google.com/p/google-guice/wiki/Injections]]
+For more details : 
+
+```java
+public MyActivity extends RoboActivity {
+  @Inject Foo foo;
+  @Inject Bar bar;
+}
+
+public class Foo {
+  @Inject Bar bar;
+}
+
+@ContextSingleton
+public class Bar {
+}
+```
+
+In that case : 
+
+```java
+new MyRoboActivity().foo != new MyRoboActivity().foo
+MyRoboActivity a = new MyRoboActivity();
+a.bar == a.foo.bar
+```
 
 ### RoboGuice 3.0 
 
@@ -80,4 +99,11 @@ public class Bar {
 }
 ```
 
-In that case, every annotated field : `@Inject Foo foo;` will receive a different instance of `Foo`. On the opposite, all the annotated fields `@Inject Bar bar;`, within the same fragment scope will receive the same instance of `Bar` per fragment. For instance, in the example above, `myFragment.bar = myFragment.foo.bar`.
+In that case, every annotated field : `@Inject Foo foo;` will receive a different instance of `Foo`. On the opposite, all the annotated fields `@Inject Bar bar;`, within the same fragment scope will receive the same instance of `Bar` per fragment. 
+
+For instance, in the example above, 
+
+```java
+myFragment.bar = myFragment.foo.bar
+new MyFragment().bar = new MyFragment().foo.bar
+```
