@@ -26,6 +26,7 @@
 
 ## Background
 
+-   [[RoboGuice  Standard Injections]]
 -   How Injection Works
 -   When Injection Just Works, and when you have to call injectMembers()
 -   The Difference between Global and Context-scoped Injection
