@@ -21,7 +21,7 @@
 -   [[Your First Injected Fragment|InjectFragment]]
 -   [[Your First Injected Service and BroadcastReceiver|Injected-Service-and-BroadcastReceiver]]
 -   Your First Testcase
--   Your First Injection into a Custom View class
+-   [[Your First Injection into a Custom View class|Injected-Custom-Views]]
 -   [[Your First Injected Content Provider|Injected-ContentProvider]]
 
 ## Background
