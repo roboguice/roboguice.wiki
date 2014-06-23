@@ -1,4 +1,4 @@
-# Your First Singleton 
+# Your First Singleton and ContextSingleton
 
 You should be familiar with injection of Pojos before reading this, see [Your First Pojo Injection](https://github.com/roboguice/roboguice/wiki/InjectPojo).
 
