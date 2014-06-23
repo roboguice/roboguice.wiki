@@ -25,6 +25,7 @@ class MyView extends View {
 
     @Override
     public void onFinishInflate() {
+        super.onFinishInflate();
         //All injections are available from here
         //in both cases of XML and programmatic creations (see below)
         myView.setText(foo.computeFoo());
