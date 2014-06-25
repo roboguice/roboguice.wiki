@@ -1,5 +1,26 @@
-To define custom bindings, you will have to create your own module(s). 
+### Why custom bindings ?
 
+Using custom bindings, you can bind a class or an interface to subclasses, or instances, or providers.
+
+For instance, let's suppose we have : 
+```java
+public interface IFoo {}
+
+public class Foo implements IFoo {}
+```
+
+Custom bindings will allow to bind the interface `IFoo` to the class `Foo`, so that every injection of `IFoo` will provide an instance of `Foo` : 
+
+```java
+public class MyActivity extends RoboActivity {
+    //How to tell RoboGuice to inject an instance of Foo ?
+    @Inject IFoo foo;
+}
+```
+
+### Define custom bindings
+
+To define custom bindings, you will have to create your own module(s). 
 Modules can be easily defined since version 2.0 : 
 
 1. [[Register modules in your `AndroidManifest.xml` file|Simple-Custom-Binding#register-modules-in-your-androidmanifestxml-file]]
