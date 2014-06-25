@@ -20,7 +20,7 @@
 -   [[Your First Custom Binding|Simple-Custom-Binding]]
 -   [[Your First Injected Fragment|InjectFragment]]
 -   [[Your First Injected Service and BroadcastReceiver|Injected-Service-and-BroadcastReceiver]]
--   [[Your First Testcase|Testing2]
+-   [[Your First Testcase|Testing2]]
 -   [[Your First Injection into a Custom View class|Injected-Custom-Views]]
 -   [[Your First Injected Content Provider|Injected-ContentProvider]]
 -   [[Using Events in your RoboGuice application|Events]]
