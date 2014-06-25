@@ -39,7 +39,7 @@
 -   [[Use ProGuard with RoboGuice|Proguard]]
 -   [[Define advanced custom bindings|Advanced-Custom-Bindings]]
 -   Remove or replace RoboGuice's default bindings
--   Use your own BaseActivity with RoboGuice
+-   [[Use your own BaseActivity with RoboGuice|Using-your-own-BaseActivity-with-RoboGuice]]
 -   Inject into an object that you don't instantiate
 -   Dealing with Circular Dependencies
 -   [[Work with Library Projects|LibraryProjects]]
