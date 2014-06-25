@@ -2,8 +2,9 @@ To define custom bindings, you will have to create your own module(s).
 
 Modules can be easily defined since version 2.0 : 
 
-1. Register modules in your `AndroidManifest.xml` file
-2. Create classes that extends `AbstractModule`
+1. [[Register modules in your `AndroidManifest.xml` file|Simple-Custom-Binding#register-modules-in-your-androidmanifestxml-file]]
+2. [[Create classes that extend `AbstractModule`|Simple-Custom-Binding#create-classes-that-extend-abstractmodule]]
+
 
 #### Register modules in your `AndroidManifest.xml` file
 
@@ -16,7 +17,7 @@ In your `AndroidManifest.xml` file, add some meta-data *inside* the `application
     </application>
 ```
 
-#### Create classes that extends `AbstractModule`
+#### Create classes that extend `AbstractModule`
 
 Each module class that was registered previously has to be created. Please note that these classes will be instantiated via reflection, read below to see which constructors are allowed.
 
