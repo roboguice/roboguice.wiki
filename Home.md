@@ -33,6 +33,7 @@ This example is 19 lines of code. If you're trying to read through onCreate(), y
 Compare this to the same app, written using RoboGuice:
 
 ```java
+    @ContentView(R.layout.main)
     class RoboWay extends RoboActivity { 
         @InjectView(R.id.name)             TextView name; 
         @InjectView(R.id.thumbnail)        ImageView thumbnail; 
@@ -42,13 +43,12 @@ Compare this to the same app, written using RoboGuice:
 
         public void onCreate(Bundle savedInstanceState) { 
             super.onCreate(savedInstanceState); 
-            setContentView(R.layout.main);
             name.setText( "Hello, " + myName ); 
         } 
     } 
 ```
 
-In this example, onCreate() is much easier to take in at a glance. All the platform boilerplate is stripped away and you're left with just your own app's business logic. Do you need a SystemService? Inject one. Do you need a View or Resource? Inject those, too, and RoboGuice will take care of the details.
+In this example, `onCreate()` is much easier to take in at a glance. All the platform boilerplate is stripped away and you're left with just your own app's business logic. Do you need a `SystemService`? Inject one. Do you need a `View` or `Resource`? Inject those, too, and RoboGuice will take care of the details.
 
 RoboGuice's goal is to make your code be about your app, rather than be about all the initialization and lifecycle code you typically have to maintain in Android.
 
