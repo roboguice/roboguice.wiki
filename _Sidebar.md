@@ -36,6 +36,7 @@
 ## How To
 
 -   [[Use ProGuard with RoboGuice|Proguard]]
+-   [[Define simple custom bindings|Simple-Custom-Binding]]
 -   Remove or replace RoboGuice's default bindings
 -   Use your own BaseActivity with RoboGuice
 -   Inject into an object that you don't instantiate
