@@ -17,7 +17,7 @@
 -   [[Your First System Service Injection|InjectSystemService]]
 -   [[Your First POJO Injection|InjectPojo]]
 -   [[Your First Singleton and ContextSingleton|SingletonAndContextSingleton]] (wiki/Understanding Scopes)
--   [[Your First Custom Binding|CustomBinding]]
+-   [[Your First Custom Binding|Simple-Custom-Binding]]
 -   [[Your First Injected Fragment|InjectFragment]]
 -   [[Your First Injected Service and BroadcastReceiver|Injected-Service-and-BroadcastReceiver]]
 -   Your First Testcase
@@ -37,7 +37,6 @@
 ## How To
 
 -   [[Use ProGuard with RoboGuice|Proguard]]
--   [[Define simple custom bindings|Simple-Custom-Binding]]
 -   [[Define advanced custom bindings|Advanced-Custom-Bindings]]
 -   Remove or replace RoboGuice's default bindings
 -   Use your own BaseActivity with RoboGuice
