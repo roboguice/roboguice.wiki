@@ -3,7 +3,6 @@ Below is a list of injections that RoboGuice provides via the RoboModule as of v
 * [[Context|RoboGuice-Standard-Injections#context]]
 * [[Application|RoboGuice-Standard-Injections#application]]
 * [[Activity|RoboGuice-Standard-Injections#activity]]
-* [[Android Services|RoboGuice-Standard-Injections#android-services]]
 * [[Shared Preferences|RoboGuice-Standard-Injections#shared-preferences]]
 * [[Content Resolver|RoboGuice-Standard-Injections#content-resolver]]
 * [[Asset Manager|RoboGuice-Standard-Injections#asset-manager]]
