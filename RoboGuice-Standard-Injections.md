@@ -1,10 +1,10 @@
 Below is a list of injections that RoboGuice provides via the RoboModule as of v1.1. See RoboModule for the latest list on the head of the trunk.
 
-* Context
+* [[Context|RoboGuice-Standard-Injections#context]]
 * [[Application|RoboGuice-Standard-Injections#application]]
-* Activity
-* Android Services
-* Shared Preferences
+* [[Activity|RoboGuice-Standard-Injections#activity]]
+* [[Android Services|RoboGuice-Standard-Injections#android-services]]
+* [[Shared Preferences|RoboGuice-Standard-Injections#shared-preferences]]
 * Content Resolver
 * Asset Manager
 * Resources
