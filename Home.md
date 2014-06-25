@@ -1,6 +1,4 @@
 A brief example of what RoboGuice does
-
-A Simple Example
 ================
 
 RoboGuice is a framework that brings the simplicity and ease of Dependency Injection to Android, using Google's own Guice library. If you've ever used Spring (the \#1 enterprise framework on Java, now more popular than J2EE itself) or Guice, you already know how convenient this style of programming can be.
