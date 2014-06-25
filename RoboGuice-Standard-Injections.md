@@ -6,7 +6,7 @@ Below is a list of injections that RoboGuice provides via the RoboModule as of v
 * [[Android Services|RoboGuice-Standard-Injections#android-services]]
 * [[Shared Preferences|RoboGuice-Standard-Injections#shared-preferences]]
 * [[Content Resolver|RoboGuice-Standard-Injections#content-resolver]]
-* [[Asset Manager|RoboGuice-Standard-Injections#access-manager]]
+* [[Asset Manager|RoboGuice-Standard-Injections#asset-manager]]
 * [[Resources|RoboGuice-Standard-Injections#resources]]
 * [[Location Manager|RoboGuice-Standard-Injections#location-manager]]
 * [[Window Manager|RoboGuice-Standard-Injections#window-manager]]
