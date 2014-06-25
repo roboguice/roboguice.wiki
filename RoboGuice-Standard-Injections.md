@@ -17,7 +17,7 @@ Below is a list of injections that RoboGuice provides via the RoboModule as of v
 * [[Notification Manager|RoboGuice-Standard-Injections#notification-manager]]
 * [[Keyguard Manager|RoboGuice-Standard-Injections#keyguard-manager]]
 * [[Search Manager|RoboGuice-Standard-Injections#search-manager]]
-* [[Vibrator Manager|RoboGuice-Standard-Injections#vibrator-manager]]
+* [[Vibrator Manager|RoboGuice-Standard-Injections#vibrator]]
 * [[Connectivity Manager|RoboGuice-Standard-Injections#connectivity-manager]]
 * [[Wifi Manager|RoboGuice-Standard-Injections#wifi-manager]]
 * [[Input Method Manager|RoboGuice-Standard-Injections#input-method-manager]]
