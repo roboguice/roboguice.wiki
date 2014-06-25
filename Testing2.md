@@ -63,6 +63,7 @@ public class MyActivityTest {
 ```
 
 This test works as follow : 
+
 1. during setup, it overrides the default RoboGuice bindings and use a custom test module.
 2. this test module binds the `Service` class to a mock.
 3. the test creates an instance of `MyActivity`. It will receive the mock by injection.
