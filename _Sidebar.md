@@ -23,7 +23,7 @@
 -   Your First Testcase
 -   [[Your First Injection into a Custom View class|Injected-Custom-Views]]
 -   [[Your First Injected Content Provider|Injected-ContentProvider]]
--   [[You first events handling|Events]]
+-   [[Using Events in your RoboGuice application|Events]]
 
 ## Background
 
