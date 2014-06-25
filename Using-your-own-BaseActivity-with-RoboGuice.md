@@ -1,4 +1,6 @@
-### Version 2.0
+### RoboGuice built-in base classes
+
+#### Version 2.0
 
 RoboGuice, since version 2.0, offers a lot of different base classes you can extend from to create an application : 
 
@@ -6,7 +8,7 @@ RoboGuice, since version 2.0, offers a lot of different base classes you can ext
 * support activity class (FragmentActivity), support fragments.
 * services, content providers and broadcast receivers.
 
-### Version 3.0
+#### Version 3.0
 
 RoboGuice, since version 3.0, offers all RoboGuice 2.0 base classes and adds integration with the new Google Map Fragments and action bar sherlock integration. 
 
