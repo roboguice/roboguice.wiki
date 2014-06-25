@@ -1,7 +1,7 @@
 Below is a list of injections that RoboGuice provides via the RoboModule as of v1.1. See RoboModule for the latest list on the head of the trunk.
 
 * Context
-* [[Application|#application]]
+* [[Application|RoboGuice-Standard-Injections#application]]
 * Activity
 * Android Services
 * Shared Preferences
