@@ -4,7 +4,7 @@ RoboGuice supports the ability to send and receive context-based events in your 
 
 Thanks to Adam Tybor and John Ericksen for making this feature happen.
 
-A simple example:
+#### A simple example :
 
 ```java
 public class MyActivity extends RoboActivity {
@@ -29,6 +29,8 @@ public class MyActivity extends RoboActivity {
 }
 ```
 
+#### Registering any event listener
+ 
 If you don't want to handle events inside your `RoboActivity` class, you can define a separate listener class.
 The only requirement in this case is to register your listener, and this achieved automatically when you inject them : 
 
@@ -50,10 +52,9 @@ The only requirement in this case is to register your listener, and this achieve
     }
 ```
 
-(Please note that in the first example, the activity itself is a listener, and as every `RoboActivity`, its members are injected during `onCreate()`.
+(Please note that in the first example, the activity itself is a listener, and as every `RoboActivity`, its members are injected during `onCreate()`. This registers its `@Observes` annotated methods).
 
-Things to be Aware of
----------------------
+#### Things to be Aware of
 
 -   You must register your listeners in a context by injecting them.
 -   Events only propagate within a given context, not across contexts. So don't try to expect a listener registered in one activity to get the events sent by another activity.
