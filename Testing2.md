@@ -27,7 +27,7 @@ public class MyService {
 }
 ```
 
-Then, you can write a simple test checks that your activity invokes its service properly : 
+Then, you can write a simple test that checks that your activity invokes its service properly : 
 
 ```java
 @RunWith(RobolectricTestRunner.class)
@@ -69,3 +69,61 @@ This test works as follow :
 3. the test creates an instance of `MyActivity`. It will receive the mock by injection.
 4. we verify the mock has been called.
 
+#### Test a Service 
+
+Suppose we have a "service" like : 
+
+```java
+public class MyService {
+    @Inject Vibrator vibrator;
+    @Inject Context context;
+
+    public void compute() {
+        context...
+        vibrator.vibrate(...);
+    }
+}
+```
+
+Then, you can write a simple test that checks that the service invokes the vibrator properly : 
+
+```java
+@RunWith(RobolectricTestRunner.class)
+public class ServiceTest {
+    protected Vibrator vibratorMock = mock(Vibrator.class);
+    protected Service service;
+
+    @Before
+    public void setup() {
+        // Override the default RoboGuice module
+        RoboGuice.overrideApplicationInjector(Robolectric.application, new MyTestModule());
+        service = RoboGuice.getInjector(Robolectric.application).getInstance(Service.class);
+    }
+
+    @After
+    public void teardown() {
+        // Don't forget to tear down our custom injector to avoid polluting other test classes
+        RoboGuice.Util.reset();
+    }
+
+    @Test
+    public void computeShouldCausePhoneToVibrate() {
+        service.compute();
+        verify(vibratorMock).vibrate(...);
+    }
+
+    public class MyTestModule extends AbstractModule {
+        @Override
+        protected void configure() {
+            bind(Vibrator.class).toInstance(vibratorMock);
+        }
+    }
+}
+```
+
+This test works as follow : 
+
+1. during setup, it overrides the default RoboGuice bindings and use a custom test module.
+2. this test module binds the `Vibrator` class to a mock.
+3. the test creates an instance of `Service`. It will receive the context and the mock by injection.
+4. we verify the mock has been called.
