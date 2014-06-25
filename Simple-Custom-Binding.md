@@ -11,10 +11,10 @@ Modules can be easily defined since version 2.0 :
 In your `AndroidManifest.xml` file, add some meta-data *inside* the `application` tag and list all the fully qualified class names of your modules, comma separated as follows : 
 
 ```xml
-    <application ...>
-            <meta-data android:name="roboguice.modules"
-                       android:value="com.example.MyModule,com.example.MyModule2" />                
-    </application>
+<application ...>
+    <meta-data android:name="roboguice.modules"
+               android:value="com.example.MyModule,com.example.MyModule2" />                
+</application>
 ```
 
 #### Create classes that extend `AbstractModule`
