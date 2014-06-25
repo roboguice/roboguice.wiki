@@ -5,23 +5,23 @@ Below is a list of injections that RoboGuice provides via the RoboModule as of v
 * [[Activity|RoboGuice-Standard-Injections#activity]]
 * [[Android Services|RoboGuice-Standard-Injections#android-services]]
 * [[Shared Preferences|RoboGuice-Standard-Injections#shared-preferences]]
-* Content Resolver
-* Asset Manager
-* Resources
-* Location Manager
-* Window Manager
-* Layout Inflater
-* Activity Manager
-* Power Manager
-* Alarm Manager
-* Notification Manager
-* Keyguard Manager
-* Search Manager
-* Vibrator Manager
-* Connectivity Manager
-* Wifi Manager
-* Input Method Manager
-* Sensor Manager
+* [[Content Resolver|RoboGuice-Standard-Injections#content-resolver]]
+* [[Asset Manager|RoboGuice-Standard-Injections#access-manager]]
+* [[Resources|RoboGuice-Standard-Injections#resources]]
+* [[Location Manager|RoboGuice-Standard-Injections#location-manager]]
+* [[Window Manager|RoboGuice-Standard-Injections#window-manager]]
+* [[Layout Inflater|RoboGuice-Standard-Injections#layout-inflater]]
+* [[Activity Manager|RoboGuice-Standard-Injections#activity-manager]]
+* [[Power Manager|RoboGuice-Standard-Injections#power-manager]]
+* [[Alarm Manager|RoboGuice-Standard-Injections#alarm-manager]]
+* [[Notification Manager|RoboGuice-Standard-Injections#notification-manager]]
+* [[Keyguard Manager|RoboGuice-Standard-Injections#keyguard-manager]]
+* [[Search Manager|RoboGuice-Standard-Injections#search-manager]]
+* [[Vibrator Manager|RoboGuice-Standard-Injections#vibrator-manager]]
+* [[Connectivity Manager|RoboGuice-Standard-Injections#connectivity-manager]]
+* [[Wifi Manager|RoboGuice-Standard-Injections#wifi-manager]]
+* [[Input Method Manager|RoboGuice-Standard-Injections#input-method-manager]]
+* [[Sensor Manager|RoboGuice-Standard-Injections#sensor-manager]]
 
 ### Context
 * Class: Context
