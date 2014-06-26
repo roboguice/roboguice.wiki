@@ -24,6 +24,7 @@
 -   [[Your First Injection into a Custom View class|Injected-Custom-Views]]
 -   [[Your First Injected Content Provider|Injected-ContentProvider]]
 -   [[Using Events in your RoboGuice application|Events]]
+-   [[Logging via Ln|Logging]]
 
 ## Background
 
