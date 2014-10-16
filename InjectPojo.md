@@ -1,5 +1,3 @@
-# Your First POJO Injection
-
 ## Overview
 
 1. Extend RoboActivity
