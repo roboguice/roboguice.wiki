@@ -1,5 +1,3 @@
-# Your First Injection into a custom view
-
 You should be familiar with injection of Pojos before reading this, see [Your First Pojo Injection](https://github.com/roboguice/roboguice/wiki/InjectPojo) and 
 
 In RoboGuice 3, you can use this example as a template to create custom views :
