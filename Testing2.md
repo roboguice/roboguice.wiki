@@ -1,5 +1,3 @@
-### Your first test case
-
 RoboGuice makes it easier to achieve a testable Android application design. This document details how to write tests and benefit from RoboGuice when testing.
 
 In this document we use Robolectric, but if you use standard Android testing, most of this applies as well.
