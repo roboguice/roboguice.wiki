@@ -1,5 +1,3 @@
-# Your First Fragment Injection
-
 ## Overview
 
 Just like with Activities you can also use injection in Fragments. To do this you need to:
