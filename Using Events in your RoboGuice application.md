@@ -1,5 +1,3 @@
-### Using Events in your RoboGuice application
-
 RoboGuice supports the ability to send and receive context-based events in your application. This can be particularly useful to help you modularize by allowing you to take much of your code out of the various onCreate(), onResume(), etc. lifecycle methods in Android. You can also send and receive custom events.
 
 Thanks to [Adam Tybor](https://github.com/abombss) and [John Ericksen](https://github.com/johncarl81) for making this feature happen.
