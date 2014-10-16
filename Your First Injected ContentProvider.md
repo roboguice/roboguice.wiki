@@ -1,5 +1,3 @@
-### Your First Injected ContentProvider
-
 In the same way as **Robo*Activities**, **RoboContentProviders** will receive injections automatically from RoboGuice.  For convenience you will want to be able to inject the *authority URI*, which you can define in your module:
 
 ```java
