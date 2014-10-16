@@ -1,5 +1,3 @@
-# Your First Resource Injection
-
 ## Overview
 
 To inject your first resource into an activity, you'll need to:
