@@ -18,7 +18,7 @@
 -   [[Your First POJO Injection]]
 -   [[Singletons and ContextSingletons]] (wiki/Understanding Scopes)
 -   [[Your First Custom Binding]]
--   [[Your First Injected Fragment|InjectFragment]]
+-   [[Your First Injected Fragment]]
 -   [[Your First Injected Service and BroadcastReceiver|Injected-Service-and-BroadcastReceiver]]
 -   [[Your First Testcase|Testing2]]
 -   [[Your First Injection into a Custom View class|Injected-Custom-Views]]
