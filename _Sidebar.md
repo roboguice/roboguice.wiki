@@ -13,10 +13,10 @@
 ## Tutorial
 
 -   [[Your First View Injection]]
--   [[Your First Resource Injection|InjectResource]]
--   [[Your First System Service Injection|InjectSystemService]]
--   [[Your First POJO Injection|InjectPojo]]
--   [[Your First Singleton and ContextSingleton|SingletonAndContextSingleton]] (wiki/Understanding Scopes)
+-   [[Your First Resource Injection]]
+-   [[Your First System Service Injection]]
+-   [[Your First POJO Injection]]
+-   [[Your First Singleton and ContextSingleton]] (wiki/Understanding Scopes)
 -   [[Your First Custom Binding|Simple-Custom-Binding]]
 -   [[Your First Injected Fragment|InjectFragment]]
 -   [[Your First Injected Service and BroadcastReceiver|Injected-Service-and-BroadcastReceiver]]
