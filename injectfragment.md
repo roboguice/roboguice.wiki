@@ -22,3 +22,9 @@ public class MyFragment extends RoboFragment {
 
   }
 ```
+
+## Support Fragments
+
+Note that RoboGuice 3 now supports both native and support fragment. They are located respectively in 
+* package `roboguice.fragment` (for support fragments)
+* package `roboguice.fragment.provided` (for native android SDK 11+ fragments)
