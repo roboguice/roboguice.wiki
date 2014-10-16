@@ -50,6 +50,22 @@ Assuming that the `myactivity_layout.xml` file contains a TextView with id `text
 
 That's it! You've injected your first view!
 
+### @ContentView annotation
+
+The `@ContentView` annotation can be used to further alleviate development of activities and replace the `setContentView` statement : 
+
+```java
+    @ContentView(R.layout.myactivity_layout)
+    public class MyActivity extends RoboActivity {
+        @InjectView(R.id.text1) TextView textView;
+
+        @Override
+        protected void onCreate( Bundle savedState ) {
+            textView.setText("Hello!");
+        }
+    }
+```
+
 ### More View Injections
 
 
