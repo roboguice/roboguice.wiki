@@ -22,7 +22,7 @@
 -   [[Your First Injected Service and BroadcastReceiver]]
 -   [[Your First Testcase]]
 -   [[Your First Injection into a Custom View class]]
--   [[Your First Injected Content Provider]]
+-   [[Your First Injected ContentProvider]]
 -   [[Using Events in your RoboGuice application]]
 -   [[Logging via Ln]]
 
