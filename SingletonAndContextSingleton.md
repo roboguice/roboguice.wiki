@@ -73,7 +73,7 @@ MyRoboActivity a = new MyRoboActivity();
 a.bar == a.foo.bar
 ```
 
-⚠ Warning ⚠
+### ⚠ Warning ⚠
 
 When you use the annotation `@ContextSingleton`, you create an `Object` that will not be garbage collected within a given `Context` lifecycle. It will be destroyed when the context itself is destroyed, but will remain in memory even if your context doesn't use it anymore. This annotation can still create memory leaks if you don't use it properly, for instance when using fragments. Read below and see if `@FragmentSingleton` would be enough for your needs.
 
