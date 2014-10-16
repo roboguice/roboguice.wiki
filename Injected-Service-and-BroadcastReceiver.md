@@ -1,5 +1,3 @@
-### Your First Injected Service
-
 In the same way as `Robo*Activities`, `RoboServices` and `RoboIntentServices` will receive injections automatically from RoboGuice. 
 
 Here is an example of an [Android `Service`](http://developer.android.com/reference/android/app/Service.html) using RoboGuice injections : 
