@@ -12,7 +12,7 @@
 
 ## Tutorial
 
--   [[Your First View Injection|InjectView]]
+-   [[Your First View Injection]]
 -   [[Your First Resource Injection|InjectResource]]
 -   [[Your First System Service Injection|InjectSystemService]]
 -   [[Your First POJO Injection|InjectPojo]]
