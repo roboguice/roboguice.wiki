@@ -33,7 +33,7 @@
 -   When Injection Just Works, and when you have to call injectMembers()
 -   The Difference between Global and Context-scoped Injection
 -   Analyzing a Guice Stack Trace
--   What's the difference between Nullable and Optional?
+-   [[What's the difference between Nullable and Optional?]]
 
 ## How To
 
