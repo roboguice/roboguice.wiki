@@ -441,7 +441,7 @@ public class MyActivity extends RoboActivity {
 }
 ```
 
-*Provider Example
+* Provider Example
 
 ```java
 public class MyActivity extends RoboActivity {
@@ -466,5 +466,26 @@ public class MyActivity extends RoboActivity {
 ```java
 public class MyActivity extends RoboActivity {
   @Inject Provider<SensorManager> sensorManagerProvider;
+}
+```
+
+#### Download Manager
+* Class: DownloadManager
+* Provider: SystemServiceProvider<DownloadManager>
+* Scope: @ContextScoped
+* Injection Points: Constructors, Fields, Methods
+* Availability : Android SDK 9+
+* Example
+
+```
+public class MyActivity extends RoboActivity {
+  @Inject DownloadManager downloadManager;
+}
+```
+* Provider Example
+
+```java
+public class MyActivity extends RoboActivity {
+  @Inject Provider<DownloadManager> downloadManagerProvider;
 }
 ```
