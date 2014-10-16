@@ -1,5 +1,3 @@
-# Your First System Service Injection
-
 ## Overview
 
 To inject a system service you will need to:
