@@ -1,5 +1,3 @@
-## Ln, a more natural Log.
-
 Android applications typically use the built-in `android.util.Log` facility to log information to the android console. RoboGuice provides an alternate logger which you may want to consider using.
 
 RoboGuice's [Ln](http://code.google.com/p/roboguice/source/browse/roboguice/src/main/java/roboguice/util/Ln.java) logger is similar to Log, but has the following advantages:
