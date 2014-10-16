@@ -22,6 +22,9 @@ Below is a list of injections that RoboGuice provides via the RoboModule as of v
 * [[Input Method Manager|RoboGuice-Standard-Injections#input-method-manager]]
 * [[Sensor Manager|RoboGuice-Standard-Injections#sensor-manager]]
 
+In RG 3.0 : 
+* [[Download Manager|RoboGuice-Standard-Injections#download-manager]] (for SDK 9+)
+
 ### Context
 * Class: Context
 * Provider: ContextScope
