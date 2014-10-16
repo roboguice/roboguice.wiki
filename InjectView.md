@@ -1,4 +1,4 @@
-# Your First View Injection
+# View Injection
 
 ## Overview
 
@@ -73,4 +73,4 @@ View injection doesn't end with TextViews of course. You can inject any kind of 
 
 There's no reason you have to stick with XML layouts either. You can also inject views for activities that have their content views constructed manually using java code.
 
-Views can also be injected into Fragments as well.
+Views can also be injected into Fragments & Views as well.
