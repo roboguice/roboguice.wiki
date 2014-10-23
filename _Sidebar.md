@@ -9,6 +9,7 @@
 -   [[For Projects Using Maven|InstallationMaven]]
 -   [[For Non-Maven Projects|InstallationNonMaven]]
 -   [[Inheriting from RoboGuice Classes|InheritingFromRoboGuice]]
+-   [[Upgrade Instructions from RoboGuice 2|UpgradeFromRoboGuice2]]
 
 ## Tutorial
 
