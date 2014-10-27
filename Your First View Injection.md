@@ -72,3 +72,19 @@ View injection doesn't end with TextViews of course. You can inject any kind of 
 There's no reason you have to stick with XML layouts either. You can also inject views for activities that have their content views constructed manually using java code.
 
 Views can also be injected into Fragments & Views as well.
+
+### Injecting Views into Fragments
+
+When using Fragments, View injection happens during `onViewCreated()`.  So after `super.onViewCreated()` is called, you can start using your injected views.  For example:
+
+
+```java
+@InjectView TextView commentEditText;
+
+@Override
+public void onViewCreated(View view, Bundle savedInstanceState) {
+    super.onViewCreated(view, savedInstanceState);
+
+    commentEditText.setText("Some comment");
+}
+```
