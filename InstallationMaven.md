@@ -1,7 +1,4 @@
-Install RoboGuice for Projects Using Maven
-
-Installation for Maven Projects
-===============================
+## Installation for Maven Projects
 
 Add the following pom to your `<dependencies>` list in your pom.xml:
 
@@ -9,7 +6,12 @@ Add the following pom to your `<dependencies>` list in your pom.xml:
         <dependency>
             <groupId>org.roboguice</groupId>
             <artifactId>roboguice</artifactId>
-            <version>2.0</version>
+            <version>3.0</version>
+        </dependency>
+        <dependency>
+            <groupId>org.roboguice</groupId>
+            <artifactId>roboblender</artifactId>
+            <version>3.0</version>
         </dependency>
 ```
 
