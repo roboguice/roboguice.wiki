@@ -5,8 +5,9 @@
 
 ## Installation
 
+-   [[For Projects Using Gradle|InstallationGradle]]
 -   [[For Projects Using Maven|InstallationMaven]]
--   [[For Non-Maven Projects|InstallationNonMaven]]
+-   [[For Non-Maven/Gradle Projects|InstallationNonMaven]]
 -   [[Inheriting from RoboGuice Classes|InheritingFromRoboGuice]]
 -   [[Upgrade Instructions from RoboGuice 2]]
 
