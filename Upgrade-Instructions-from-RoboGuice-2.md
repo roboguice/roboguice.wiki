@@ -2,7 +2,7 @@ This wiki page details the most important changes / enhancements that you should
 
 ## RoboBlender
 
-RoboBlender is an annotation processor designed to boost (Robo)Guice performances. RoboBlender is super easy to setup in most cases. For more advanced cases, please browse [RoboBlender wiki](https://github.com/roboguice/roboguice/wiki/RoboBlender-wiki).
+RoboBlender is an annotation processor designed to boost (Robo)Guice performances. RoboBlender is super easy to setup in most cases. For more detailed instructions, please browse [RoboBlender wiki](https://github.com/roboguice/roboguice/wiki/RoboBlender-wiki).
 
 ## Changes in module definition
 
