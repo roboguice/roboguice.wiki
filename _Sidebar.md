@@ -2,14 +2,14 @@
 
 -   [[A Simple Example|Home]]
 -   [[What's New in 2.0|WhatsNew20]]
--   [[The Bleeding Edge: 3.0 alpha 2|WhatsNew30]]
+-   [[What's new in RG 3|WhatsNew30]]
 
 ## Installation
 
 -   [[For Projects Using Maven|InstallationMaven]]
 -   [[For Non-Maven Projects|InstallationNonMaven]]
 -   [[Inheriting from RoboGuice Classes|InheritingFromRoboGuice]]
--   [[Upgrade Instructions from RoboGuice 2|UpgradeFromRoboGuice2]]
+-   [[Upgrade Instructions from RoboGuice 2]]
 
 ## Tutorial
 
@@ -35,6 +35,7 @@
 -   The Difference between Global and Context-scoped Injection
 -   Analyzing a Guice Stack Trace
 -   [[What's the difference between Nullable and Optional?]]
+-   [[RoboBlender wiki]]
 
 ## How To
 
