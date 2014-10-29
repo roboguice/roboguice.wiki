@@ -1,7 +1,6 @@
-#### Install RoboGuice for Non-Maven Projects
-
 # Installation for Non-Maven Projects
 
+We recommend using a dependency management build system such as Gradle or Maven.  However, if you wish to manually add RoboGuice to your project, use the following instructions.
 
 Download the following jar files and add them to your lib directory:
 
