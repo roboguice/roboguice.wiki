@@ -106,7 +106,7 @@ public class TestModule extends AbstractModule {
 }
 ```
 
-### Wrong bindings and injection
+### Wrong binding and injection
 
 In RoboGuice 2, and it Guice at large, it is perfectly legitimate to inject an implementation class directly. For instance, it would be possible *with RG 2* to define a module : 
 
