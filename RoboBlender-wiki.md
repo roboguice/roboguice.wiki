@@ -25,7 +25,7 @@ For advanced projects, configuration is slightly different. Let's say you define
 +-- libB
 ```
 
-In that case, you want RoboBlender to generate 3 annotation databases (see below for more details about annotation databases). The only problem is to generate annotation databases in different packages so that they don't erase each other (or create dexing duplication problems).
+In that case, you want RoboBlender to generate 3 annotation databases (see below for more details about annotation databases). The only problem is to generate annotation databases in different packages so that they don't erase each other (or create dexing duplication problems). For this, we pass a parameter to the (Robo)Blender annotation processor, it has to be prefixed with '-A', don't forget it ! (That's a javac convention.)
 
 In `app` project, add to your `build.gradle` : 
 ```groovy
@@ -56,11 +56,12 @@ Then, you need to indicate to RoboGuice in which package your annotation databas
     </application>
 ``` 
 
-The package names you define are arbitrary, but they must be valid java package names. 
+The package names you define are arbitrary, *but they must be valid java package names.* 
 
 ## Configuring RoboBlender for tests
 
 Based on the same principle, you can, for sure, use RG/RoboBlender in your tests. This applies both to standard Android tests or Robolectric tests. The only thing to care about is to create to different annotation databases in 2 different packages. One for the app annotation database, and one for the tests :
+
 In `app` project, add to your `build.gradle` : 
 ```groovy
 project.tasks.withType(JavaCompile) { task ->
@@ -78,6 +79,63 @@ There are no special instructions required to make RoboBlender work. As long as 
 ## Common pitfalls and trouble shooting
 
 ### Non-annotated injections
+
+In advanced RG based applications, it is sometimes desirable to use injections but without annotations like this (for instance) : 
+
+```java
+class A {
+   A(Context context) {
+      Foo foo = RoboGuice.getOrCreateBaseApplicationInjector(context).getInstance(Foo.class);
+      foo.bar();
+   }
+}
+```
+
+If your class `Foo` is never injected via an annotation (i.e. `@Inject Foo foo`) inside your app, then RoboBlender will not honor the binding as it considers class `Foo` to be not bound. To force RG to bind the class `Foo`, you will have to use the `superbind` method of your *RG module* : 
+
+```java
+public class TestModule extends AbstractModule {
+  public TestModule(Application application) {
+  }
+  @Override
+  protected void configure() {
+    superbind(Foo.class).to(FooImpl.class);  //note the superbind method invocation instead of bind
+  }
+}
+```
+
+And later, inject the implementation class directly : 
+
+```java
+class A {
+   @Inject FooImpl foo;
+}
+```
+
+Nevertheless, this is not a good practice : you should gain abstraction and inject `Foo`, not its implementation. With RG 3, this would not work as `FooImpl`is not considered to be bound. *With RG3*, you *must* use : 
+
+```java
+class A {
+   @Inject Foo foo;  //inject a Foo and let RG find the implementation class.
+}
+```
+
+(As stated earlier, an alternative would be to use `superbind(FooImpl)`, but here, as we define an abstraction, the above code is the most virtuous solution).
+
+### Wrong bindings and injection
+
+In RoboGuice 2, and it Guice at large, it is perfectly legitimate to inject an implementation class directly. For instance, it would be possible *with RG 2* to define a module : 
+
+```java
+public class TestModule extends AbstractModule {
+  public TestModule(Application application) {
+  }
+  @Override
+  protected void configure() {
+    bind(Foo.class).to(FooImpl.class);  //note the superbind method invocation instead of bind
+  }
+}
+```
 
 ### Disabling RoboBlender
 
@@ -143,4 +201,3 @@ Current state of RG can be found on our GH repo, branch `v4`.
 
 Please, do ! ;) 
 RG team is glad to accept PRs of good quality, with tests and that pass our checkstyle.
-
