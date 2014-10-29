@@ -4,6 +4,8 @@ With RoboBlender, you can expect from 35 to 70% speed improvements on applicatio
 
 RoboBlender can be enabled, both for libraries and applications.
 
+In this document, we only provide instructions for Gradle as it is becoming the de facto standard build system for Android. All of this would work for maven as well, but we don't provide support for it.
+
 ## Configuring RoboBlender for a simple application
 
 Put in a few words, it will work out-of-the-box (Mike's favorite sentence ;)). If your application doesn't use any library that is based on Guice/RG, except RG itself. All you have to do is to enable the annotation processor in your `build.gradle` file : 
@@ -104,24 +106,6 @@ public class TestModule extends AbstractModule {
 }
 ```
 
-And later, inject the implementation class directly : 
-
-```java
-class A {
-   @Inject FooImpl foo;
-}
-```
-
-Nevertheless, this is not a good practice : you should gain abstraction and inject `Foo`, not its implementation. With RG 3, this would not work as `FooImpl`is not considered to be bound. *With RG3*, you *must* use : 
-
-```java
-class A {
-   @Inject Foo foo;  //inject a Foo and let RG find the implementation class.
-}
-```
-
-(As stated earlier, an alternative would be to use `superbind(FooImpl)`, but here, as we define an abstraction, the above code is the most virtuous solution).
-
 ### Wrong bindings and injection
 
 In RoboGuice 2, and it Guice at large, it is perfectly legitimate to inject an implementation class directly. For instance, it would be possible *with RG 2* to define a module : 
@@ -137,7 +121,42 @@ public class TestModule extends AbstractModule {
 }
 ```
 
+And later, to inject the implementation class directly : 
+
+```java
+class A {
+   @Inject FooImpl foo;
+}
+```
+
+Nevertheless, this is not a good practice : you should gain abstraction and inject `Foo`, not its implementation. With RG 3, the above code would not work as `FooImpl`is not considered to be bound. *With RG3*, you *must* use : 
+
+```java
+class A {
+   @Inject Foo foo;  //inject a Foo and let RG find the implementation class.
+}
+```
+
+(As stated earlier, an alternative would be to use `superbind(FooImpl)`, but here, as we define an abstraction, the above code is the most virtuous solution).
+
 ### Disabling RoboBlender
+
+It is always possible to disable RoboBlender, in your tests, or in your app. This allows to run the application without Blender and benchmark performance gains, or to get trouble shoot a potential bug in RoboBlender usage (or in RoboBlender itself). To disable RoboBlender, there are 2 ways : 
+
+* using an environment variable : `roboguice.useAnnotationDatabases=false`. This can be useful for tests..
+* by code `RoboGuice.setUseAnnotationDatabases(false)`. This must be done *before* creating the first injector, for instance inside an application class.
+
+## Javadoc problems
+
+By default RoboBlender creates the annotation database in the target classes directory of your build. This can prevent Javadoc or other technologies (like byte code weavers) to work properly.
+
+In that case, you can tell RoboBlender to generate annotation databases into a different folder : 
+
+```groovy
+variants.all { variant ->
+  variant.javaCompile.options.compilerArgs += ['-s', project.file('build/generated')]
+}
+```
 
 ## How does it work ?
 
@@ -145,8 +164,8 @@ RoboBlender is an extension of Blender, in the same way as RoboGuice extends Gui
 
 The main idea behind Blender is that Dependency Injection can be divided into 3 topics : 
 1. creating bindings (what you do in a RG module)
-2. finding injection points (all the @Inject -and siblings- annotated fields, constructor, methods...)
-3. assigning bound values into injection points (actually setting the injected field value in the field).
+2. finding injection points (all the `@Inject` -and siblings- annotated fields, constructor, methods...)
+3. assigning bound values into injection points (actually setting the value in the field).
 
 Blender optimizes : 
 * step 1, by filtering all the classes that are actually in use by your application / library. RoboGuice defines a lot of bindings, and only a subset of them is used by a given application. RoboBlender will simply discard the unused bindings to save some time at startup.
@@ -182,6 +201,8 @@ Annotation databases are not data structures.. They are expressed in the form of
 * it's easy to embed them in Android and Java apps, which have very different resource loading mechanisms.
 * you can see the code of the annotation database and check it in last resort if you suspect a bug.
 * databases are designed to be merged at runtime, thus we don't create a new data structure that will require to be merged as soon as it is created : we directly generate the code to merge them.
+
+Note : we use [apache velocity](http://velocity.apache.org/) to create annotation databases, at compile time.
 
 You can find the annotation database after RoboBlender has been activated in your project, look for a class named `AnnotationDatabaseImpl`. By default, it is located in the default java package, but this can be customized.
 
