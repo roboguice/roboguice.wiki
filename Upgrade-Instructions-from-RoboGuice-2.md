@@ -9,7 +9,7 @@ RoboBlender is an annotation processor designed to boost (Robo)Guice performance
         provided 'org.roboguice:roboblender:3.+'
     }
 ```
-For more detailed information, please browse [RoboBlender wiki](https://github.com/roboguice/roboguice/wiki/RoboBlender-wiki).
+Your app will work without RoboBlender, but it will not benefit from RoboBlender's increased performance. For more detailed information, please browse [RoboBlender wiki](https://github.com/roboguice/roboguice/wiki/RoboBlender-wiki).
 
 ## Changes in module definition
 
