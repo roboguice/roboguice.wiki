@@ -2,7 +2,7 @@ RoboBlender is an annotation processor that has been introduced in RoboGuice 3 r
 
 With RoboBlender, you can expect from 35 to 70% speed improvements on application startup and around 30% of RAM saved. You will also note that garbage collector runs much less often with RoboBlender.
 
-RoboBlender can be enabled, both for libraries and applications.
+RoboBlender can be enabled, both for libraries and applications. *RoboBlender is purely optional. If you don't set it up, RG will work, but you won't benefit from RG latest improvements.*
 
 In this document, we only provide instructions for Gradle as it is becoming the de facto standard build system for Android. All of this would work for maven as well, but we don't provide support for it.
 
