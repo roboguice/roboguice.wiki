@@ -2,7 +2,14 @@ This wiki page details the most important changes / enhancements that you should
 
 ## RoboBlender
 
-RoboBlender is an annotation processor designed to boost (Robo)Guice performances. RoboBlender is super easy to setup in most cases. For more detailed instructions, please browse [RoboBlender wiki](https://github.com/roboguice/roboguice/wiki/RoboBlender-wiki).
+RoboBlender is an annotation processor designed to boost (Robo)Guice performances. RoboBlender is super easy to setup in most cases. For most apps, just add the following to your `build.gradle`:
+
+```groovy
+    project.dependencies {
+        provided 'org.roboguice:roboblender:3.+'
+    }
+```
+For more detailed information, please browse [RoboBlender wiki](https://github.com/roboguice/roboguice/wiki/RoboBlender-wiki).
 
 ## Changes in module definition
 
