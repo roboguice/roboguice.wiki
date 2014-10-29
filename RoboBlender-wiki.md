@@ -20,7 +20,7 @@ project.dependencies {
 
 ## Proguard instructions
 
-There are no special instructions required to make RoboBlender work. As long as you apply the usual proguard configuration for RG, your settings should work with RoboBlender too.
+There are no special instructions required to make RoboBlender work. As long as you apply the usual [proguard configuration for RG](https://github.com/roboguice/roboguice/wiki/ProGuard), your settings should work with RoboBlender too.
 
 ## Common pitfalls and trouble shooting
 
@@ -45,7 +45,34 @@ We are actively researching alternatives technological solutions to speed up Gui
 
 ### The annotation database 
 
-RoboBlender & Blender 
+RoboBlender & Blender are annotation processors that create an annotation database at compile time.
+
+The annotation database contains : 
+* the name of all classes that are bound in your application. For instance, if you declare a class like : 
+```java
+public class A {
+  @Inject String s;
+}
+```
+Blender considers that the class `String` is bound.
+
+* the descriptions (type of fields, signature of methods/constructor) that use an @Inject annotation. For instance, if you declare a class like : 
+
+```java
+public class A {
+  @Inject String s;
+}
+```
+Blender will create an entry for class `A`, field `s` of type `String`.
+
+The annotation database is generated on a project basis. This means that if you use both a library that use RG and an application that uses RG itself, we will generate 2 annotation databases.
+
+Annotation databases are not data structures.. They are expressed in the form of java code. The advantages of this technique are that : 
+* it's easy to embed them in Android and Java apps, which have very different resource loading mechanisms.
+* you can see the code of the annotation database and check it in last resort if you suspect a bug.
+* databases are designed to be merged at runtime, thus we don't create a new data structure that will require to be merged as soon as it is created : we directly generate the code to merge them.
+
+You can find the annotation database after RoboBlender has been activated in your project, look for a class named `AnnotationDatabaseImpl`. By default, it is located in the default java package, but this can be customized.
 
 ## Where is the RoboBlender / Blender codebase 
 
