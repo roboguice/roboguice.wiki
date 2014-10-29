@@ -6,7 +6,7 @@
 Download the following jar files and add them to your lib directory:
 
 -   [RoboGuice 3.0](http://repo1.maven.org/maven2/org/roboguice/roboguice/3.0/roboguice-3.0.jar)
--   [RoboBlender 3.0](http://repo1.maven.org/maven2/org/roboguice/roboblender/3.0/roboguice-3.0.jar)
+-   [RoboBlender 3.0](http://repo1.maven.org/maven2/org/roboguice/roboblender/3.0/roboblender-3.0.jar)
 -   [jsr330](http://repo1.maven.org/maven2/javax/inject/javax.inject/1/javax.inject-1.jar) javax.inject (JSR-330 support)
 -   [jsr305](http://repo1.maven.org/maven2/com/google/code/findbugs/jsr305/1.3.9/jsr305-1.3.9.jar) *(optional support for [@Nullable annotation](http://code.google.com/p/google-guice/wiki/UseNullable), if desired)*
 
