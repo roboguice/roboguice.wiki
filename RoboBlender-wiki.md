@@ -1,12 +1,12 @@
 RoboBlender is an annotation processor that has been introduced in RoboGuice 3 release.
 
-With RoboBlender, you can expect from 35 to 70% speed improvements on application startup and around 30% of RAM saved.
+With RoboBlender, you can expect from 35 to 70% speed improvements on application startup and around 30% of RAM saved. You will also note that garbage collector runs much less often with RoboBlender.
 
 RoboBlender can be enabled, both for libraries and applications.
 
 ## Configuring RoboBlender for a simple application
 
-Put in a few words, it will work out of the box. If your application doesn't use any library that is based on Guice/RG. All you have to do is to enable the annotation processor in your `build.gradle` file : 
+Put in a few words, it will work out-of-the-box (Mike's favorite sentence ;)). If your application doesn't use any library that is based on Guice/RG, except RG itself. All you have to do is to enable the annotation processor in your `build.gradle` file : 
 
 ```groovy
 project.dependencies {
@@ -16,8 +16,61 @@ project.dependencies {
 
 ## Configuring RoboBlender for a large application using libraries
 
+For advanced projects, configuration is slightly different. Let's say you define a project like : 
+
+```bash
++ root
++-- app
++-- libA
++-- libB
+```
+
+In that case, you want RoboBlender to generate 3 annotation databases (see below for more details about annotation databases). The only problem is to generate annotation databases in different packages so that they don't erase each other (or create dexing duplication problems).
+
+In `app` project, add to your `build.gradle` : 
+```groovy
+project.tasks.withType(JavaCompile) { task ->
+    options.compilerArgs << "-AguiceAnnotationDatabasePackageName=<your app package>"
+}
+```
+
+In `libA` project, add to your `build.gradle` : 
+```groovy
+project.tasks.withType(JavaCompile) { task ->
+    options.compilerArgs << "-AguiceAnnotationDatabasePackageName=<your libA package>"
+}
+```
+
+In `libB` project, add to your `build.gradle` : 
+```groovy
+project.tasks.withType(JavaCompile) { task ->
+    options.compilerArgs << "-AguiceAnnotationDatabasePackageName=<your libB package>"
+}
+```
+
+Then, you need to indicate to RoboGuice in which package your annotation databases are located. For this, in the app `AndroidManifest.xml`, add the following : 
+
+```xml
+    <application ...>
+        <meta-data android:name="roboguice.annotations.packages" android:value="<your app package>,<your libA package>,<your libB package>"/>
+    </application>
+``` 
+
+The package names you define are arbitrary, but they must be valid java package names. 
+
 ## Configuring RoboBlender for tests
 
+Based on the same principle, you can, for sure, use RG/RoboBlender in your tests. This applies both to standard Android tests or Robolectric tests. The only thing to care about is to create to different annotation databases in 2 different packages. One for the app annotation database, and one for the tests :
+In `app` project, add to your `build.gradle` : 
+```groovy
+project.tasks.withType(JavaCompile) { task ->
+  if (!task.name.contains('Test')) {
+    options.compilerArgs << "-AguiceAnnotationDatabasePackageName=<your app package>"
+  } else {
+    options.compilerArgs << "-AguiceAnnotationDatabasePackageName=<your app package + '.test'>"
+  }
+}
+```
 ## Proguard instructions
 
 There are no special instructions required to make RoboBlender work. As long as you apply the usual [proguard configuration for RG](https://github.com/roboguice/roboguice/wiki/ProGuard), your settings should work with RoboBlender too.
