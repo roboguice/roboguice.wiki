@@ -171,6 +171,8 @@ Blender optimizes :
 * step 1, by filtering all the classes that are actually in use by your application / library. RoboGuice defines a lot of bindings, and only a subset of them is used by a given application. RoboBlender will simply discard the unused bindings to save some time at startup.
 * step 2, by creating an *annotation database* (built at compile time) that contains all injection points in your application. By default Guice scans all your classes and all fields, methods and constructors to detect injection points. Thanks to RoboBlender, we know where those injection points are at compile time and we directly 'feed' the injection points to Guice to save time & RAM.
 
+You can find a more in-depth presentation of RoboBlender on [speakerdeck](https://speakerdeck.com/stephanenicolas/blender-boosting-guice-with-annotation-processing). 
+
 We are actively researching alternatives technological solutions to speed up Guice even more. You can access our [technology review page in the wiki](https://github.com/roboguice/roboguice/wiki/Alternatives-to-reflection-for-Android). Feel free to contribute to new ideas.
 
 ### The annotation database 
