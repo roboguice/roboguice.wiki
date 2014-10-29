@@ -1,8 +1,7 @@
 # Table of Contents
 
 -   [[A Simple Example|Home]]
--   [[What's New in 2.0|WhatsNew20]]
--   [[What's new in RG 3|WhatsNew30]]
+-   [[What's New in 3.0|WhatsNew30]]
 
 ## Installation
 
