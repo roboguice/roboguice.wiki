@@ -2,7 +2,7 @@
 
 We recommend using a dependency management build system such as Gradle or Maven.  However, if you wish to manually add RoboGuice to your project, use the following instructions.
 
-Download the following jar files and add them to your lib directory:
+Download the following jar files and add them to your lib directory (Please note that the link below are for RoboGuice 3.0, we won't update them for every new version of RG.):
 
 -   [RoboGuice 3.0](http://repo1.maven.org/maven2/org/roboguice/roboguice/3.0/roboguice-3.0.jar)
 -   [RoboBlender 3.0](http://repo1.maven.org/maven2/org/roboguice/roboblender/3.0/roboblender-3.0.jar)
