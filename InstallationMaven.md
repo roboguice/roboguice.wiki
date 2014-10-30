@@ -6,12 +6,14 @@ Add the following pom to your `<dependencies>` list in your pom.xml:
         <dependency>
             <groupId>org.roboguice</groupId>
             <artifactId>roboguice</artifactId>
-            <version>3.0</version>
+            <version>x.y.z</version>
         </dependency>
+        <!-- If you use RG 3, you can optionally add RoboBlender (advised) -->
         <dependency>
             <groupId>org.roboguice</groupId>
             <artifactId>roboblender</artifactId>
-            <version>3.0</version>
+            <scope>provided</scope>
+            <version>x.y.z</version>
         </dependency>
 ```
 
