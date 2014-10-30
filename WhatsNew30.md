@@ -7,7 +7,6 @@ We added some new features to RoboGuice, but development of RoboGuice 3.0 was fo
 What's New in RoboGuice 3:
 - Compile-time annotation processing using Blender, a Guice preprocessor
 - Simplified roboguice configuration using AndroidManifest
-- Use InjectView inside of custom views
 - The complete [changelog](https://github.com/roboguice/roboguice/issues?q=milestone%3A3.0+is%3Aclosed)
 
 To upgrade from RoboGuice 2, visit our [upgrade instructions](https://github.com/roboguice/roboguice/wiki/Upgrade-Instructions-from-RoboGuice-2).
