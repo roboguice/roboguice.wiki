@@ -9,7 +9,7 @@ Add the following pom to your `<dependencies>` list in your pom.xml:
     }
  ```
 
-If you'd like to be able to mark certain injections as Nullable, you'll want to add the optional [@Nullable annotation](http://code.google.com/p/google-guice/wiki/UseNullable) as well. Any annotation, from any package/jar, whose name is "Nullable" will work, for instance, you can use findbugs jars like this :
+If you'd like to be able to mark certain injections as Nullable, you can either use the [android support annotations](http://tools.android.com/tech-docs/support-annotations) in your local Android SDK, or you can add the optional [@Nullable annotation](http://code.google.com/p/google-guice/wiki/UseNullable) like this :
 
 ```groovy  
     project.dependencies {
@@ -18,5 +18,4 @@ If you'd like to be able to mark certain injections as Nullable, you'll want to 
     }
 ```
 
-But any other Nullable annotation would work, like those contained in [android support annotations](http://tools.android.com/tech-docs/support-annotations), though it is not available on maven central but only in your local android sdk maven repo.
-
+(Any annotation whose name is "Nullable" will work.)
