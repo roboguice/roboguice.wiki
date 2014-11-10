@@ -16,13 +16,12 @@ We think RoboGuice 3 remains easier to use than other DI frameworks out there, a
 
 Even with the faster devices in the market we want to keep improving RoboGuice for older devices, so work has already begun on RoboGuice 4.  RoboGuice 4 will further shift even more computation to the compilation phase, while still providing all of the power and flexibility of runtime dependency injection.  We have more developers than we did back when we wrote version 2, so we expect to be able to release major new versions more quickly in the future.
 
-RoboGuice 3 has already been in production use in the Groupon app for several months, so we believe it's pretty solid and ready for production in your apps.  To upgrade, visit this page XX for instructions.
+RoboGuice 3 has already been in production use in the Groupon app for several months, so we believe it's pretty solid and ready for production in your apps.  To upgrade, visit [this page](https://github.com/roboguice/roboguice/wiki/Upgrade-Instructions-from-RoboGuice-2) for instructions.
 
 Go upgrade your apps!  And if you run into any trouble, you'll get the best response from StackOverflow, but you can also reach us on the RoboGuice Group.
 
 Cheers,
 The RoboGuice Team
-
 
 
 
