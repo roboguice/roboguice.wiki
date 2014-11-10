@@ -1,6 +1,10 @@
 An outline of where we expect RoboGuice to go
 
-3.0 (anticipated)
+3.0.1
+-----------------
+- Fix for constructor injection: https://github.com/roboguice/roboguice/issues/261 
+
+3.0
 -----------------
 - [Change List](https://github.com/roboguice/roboguice/issues?milestone=1&page=1&state=closed)
 
