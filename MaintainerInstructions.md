@@ -12,7 +12,8 @@ If you're a user of RoboGuice, you will probably not need to read this documenta
 
   * Install Apache Maven from http://maven.apache.org/
   * Install the Android SDK including all platform versions and all extras
-  * Run ```mvn clean install``` from the root directory to build roboguice and the sample astroboy.
+  * Run ```mvn clean install -P default,guice``` from the root directory to build the embedded version of guice, roboguice and the sample astroboy.
+  * After you have build the guice fork once, you don't need to rebuild it except if you modify it, you can then just use ```mvn clean install```
   * Deploy astroboy on a connected device/emulator with
 ```
   cd astroboy
@@ -32,22 +33,19 @@ If you're a user of RoboGuice, you will probably not need to read this documenta
 
  * `mvn install` to build the apk
  * `mvn android:deploy` to deploy the apk to a running emulator or device
+ * `mvn android:run` to run astroboy inside the emulator or device
 
 ## Common Build Targets in tests folder (instrumentation code) 
 
 To run the test you will have to have a running emulator or connected device
 
-  * `ant tests` or `mvn install` to build and run the tests
+  * `mvn tests` or `mvn install` to build and run the tests
 
 ## Style Guide 
 
-RoboGuice follows some fairly established java style conventions, and some that are less established.  In general, follow the examples you see in the existing code, but here are a few that may not be obvious:
+RoboGuice follows some fairly established java style conventions, and some that are less established. 
 
-  * Don't use hungarian notation.
-  * Prefer protected over private to allow library users to override functionality.
-  * Similarly, don't use final for fields.
-  * But DO prefer final for local variables.
-  * Prefer vertical spacing to curly braces for single-statement conditionals.
+RoboGuice uses a checkstyle file that describes its style. Run `mvn checkstyle` to ensure your code and/or contributions follow our coding style.
 
 ## Help
 
