@@ -1,6 +1,6 @@
 ## Installation for Gradle Projects
 
-Add the following pom to your `<dependencies>` list in your pom.xml:
+Add the following pom to the `dependencies` section of your gradle build file :
 
 ```groovy
     project.dependencies {
