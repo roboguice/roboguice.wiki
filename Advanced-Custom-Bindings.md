@@ -1,6 +1,6 @@
 # Your Second Custom Binding
 
-This document proposes a more fine grained approach to the creation of custom bindings than [[Simple Custom Binding]].
+This document proposes a more fine grained approach to the creation of custom bindings than [[Your First Custom Binding]].
 
 ## Overview
 
